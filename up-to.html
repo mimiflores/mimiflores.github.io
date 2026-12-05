@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>what im up to · mimi flores</title>
+  <meta name="description" content="What mimi flores is up to lately.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main.page { max-width: 760px; }
+    [hidden] { display: none !important; }
+    .list { list-style: none; margin: 0; padding: 0; counter-reset: fib; }
+    .list li { border-top: 1px solid rgba(22, 34, 61, .2); }
+    .list li:last-child { border-bottom: 1px solid rgba(22, 34, 61, .2); }
+    .entry { display: grid; grid-template-columns: 3.2em 1fr auto; gap: 6px 16px; align-items: baseline; padding: 22px 2px; text-decoration: none; color: inherit; }
+    .entry .num { font-family: var(--mono); font-size: 13px; color: var(--gold); }
+    .entry .t { font-size: clamp(21px, 2.6vw, 28px); font-weight: 700; line-height: 1.2;
+      text-decoration: underline wavy transparent; text-decoration-thickness: 1.5px; text-underline-offset: 7px; transition: text-decoration-color .25s; }
+    .entry .d { font-family: var(--mono); font-size: 13px; color: var(--muted); white-space: nowrap; }
+    .entry .peek { grid-column: 2 / 4; margin: 0; font-size: 16px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .entry:hover .t, .entry:focus-visible .t { text-decoration-color: var(--wave); }
+    .entry:focus-visible { outline: none; }
+
+    .piece .back { font-family: var(--mono); font-size: 14px; color: var(--muted); text-decoration: none; }
+    .piece .back:hover { color: var(--ink); }
+    .piece .d { margin: 26px 0 4px; font-family: var(--mono); font-size: 13px; color: var(--gold); }
+    .piece h1 { margin: 0 0 26px; font-size: clamp(34px, 5vw, 52px); font-weight: 800; line-height: 1.1; }
+    .body { font-size: clamp(17px, 1.9vw, 20px); line-height: 1.85; }
+    .body p { margin: 0 0 1.1em; }
+    .body a { color: var(--prussian); }
+    .mark { display: block; margin: 34px auto 0; color: var(--gold); text-align: center; font-family: var(--mono); letter-spacing: .3em; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="seal" href="./" aria-label="mimi flores, home">mf</a>
+    <nav aria-label="Main">
+      <a href="projects.html">projects</a>
+      <a href="up-to.html" aria-current="page">what im up to</a>
+      <a href="life.html">life!</a>
+      <a href="contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section id="index">
+      <p class="kicker">updates, numbered the only way that makes sense</p>
+      <h1 class="title">what im up to</h1>
+      <ul class="list" id="list"></ul>
+    </section>
+    <article class="piece" id="piece" hidden>
+      <a class="back" href="#">← all updates</a>
+      <p class="d" id="p-date"></p>
+      <h1 id="p-title"></h1>
+      <div class="body" id="p-body"></div>
+      <span class="mark" aria-hidden="true">1 1 2 3 5</span>
+    </article>
+  </main>
+
+  <div class="shore" aria-hidden="true">
+    <div class="w w1"><svg viewBox="0 0 2400 110" preserveAspectRatio="none"><path fill="#8fb0c6" d="M0 55 Q75 33 150 55 T300 55 T450 55 T600 55 T750 55 T900 55 T1050 55 T1200 55 T1350 55 T1500 55 T1650 55 T1800 55 T1950 55 T2100 55 T2250 55 T2400 55 L2400 110 L0 110Z"/></svg></div>
+    <div class="w w2"><svg viewBox="0 0 2400 110" preserveAspectRatio="none"><path fill="#1f4e79" d="M0 75 Q60 57 120 75 T240 75 T360 75 T480 75 T600 75 T720 75 T840 75 T960 75 T1080 75 T1200 75 T1320 75 T1440 75 T1560 75 T1680 75 T1800 75 T1920 75 T2040 75 T2160 75 T2280 75 T2400 75 L2400 110 L0 110Z"/></svg></div>
+  </div>
+
+  <script>
+  // ---------- your updates: newest first. each paragraph is one string. ----------
+  const POSTS = [
+    {
+      id: 'this-winter', title: 'this winter', date: 'dec 2026',
+      body: [
+        'Replace this with what you are up to right now: classes, recruiting, clubs, what you are reading, how Arsenal is doing.',
+        'Add a new update by copying this block to the top of the list and giving it a new id.',
+      ],
+    },
+    {
+      id: 'fall-quarter', title: 'fall quarter', date: 'nov 2026',
+      body: [
+        'An older update. Keeping a few around makes a nice little timeline.',
+      ],
+    },
+  ];
+
+  // ---------- no need to edit below ----------
+  const fib = (k) => { let a = 1, b = 1; for (let i = 1; i < k; i++) [a, b] = [b, a + b]; return a; };
+  const list = document.getElementById('list');
+  POSTS.forEach((p, i) => {
+    const li = document.createElement('li');
+    li.innerHTML = `<a class="entry" href="#${p.id}"><span class="num">${fib(POSTS.length - i)}</span><span class="t"></span><span class="d"></span><p class="peek"></p></a>`;
+    li.querySelector('.t').textContent = p.title;
+    li.querySelector('.d').textContent = p.date;
+    li.querySelector('.peek').textContent = p.body[0];
+    list.appendChild(li);
+  });
+  function route() {
+    const p = POSTS.find((x) => x.id === location.hash.slice(1));
+    document.getElementById('index').hidden = !!p;
+    document.getElementById('piece').hidden = !p;
+    if (!p) { document.title = 'what im up to · mimi flores'; return; }
+    document.title = `${p.title} · mimi flores`;
+    document.getElementById('p-date').textContent = p.date;
+    document.getElementById('p-title').textContent = p.title;
+    const body = document.getElementById('p-body'); body.innerHTML = '';
+    p.body.forEach((t) => { const el = document.createElement('p'); el.textContent = t; body.appendChild(el); });
+    scrollTo(0, 0);
+  }
+  addEventListener('hashchange', route); route();
+  </script>
+</body>
+</html>

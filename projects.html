@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projects · mimi flores</title>
+  <meta name="description" content="Things mimi flores has built and analyzed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* projects tile a golden rectangle: squares of 8, 5, 3, 2, 1, 1 on a 13 × 8 grid,
+       and a quarter arc in each square traces the spiral through them */
+    .golden {
+      display: grid; grid-template-columns: repeat(13, 1fr); grid-template-rows: repeat(8, 1fr);
+      aspect-ratio: 13 / 8; gap: 0; border: 1.5px solid var(--ink); background: rgba(251, 246, 234, .45);
+    }
+    .tile { position: relative; border: 1.5px solid var(--ink); margin: -0.75px; padding: clamp(12px, 2vw, 26px);
+      display: flex; flex-direction: column; justify-content: flex-end; text-decoration: none; color: inherit; overflow: hidden;
+      transition: background .3s; }
+    .tile::after { content: ''; position: absolute; inset: 0; pointer-events: none; border: 0 solid var(--gold); opacity: .8; }
+    a.tile:hover, a.tile:focus-visible { background: rgba(143, 176, 198, .25); outline: none; }
+
+    .t8 { grid-column: 1 / 9;   grid-row: 1 / 9; }
+    .t5 { grid-column: 9 / 14;  grid-row: 1 / 6; }
+    .t3 { grid-column: 11 / 14; grid-row: 6 / 9; }
+    .t2 { grid-column: 9 / 11;  grid-row: 7 / 9; }
+    .t1a{ grid-column: 9 / 10;  grid-row: 6 / 7; }
+    .t1b{ grid-column: 10 / 11; grid-row: 6 / 7; }
+    .t8::after  { border-top-width: 2px; border-left-width: 2px;   border-top-left-radius: 100%; }
+    .t5::after  { border-top-width: 2px; border-right-width: 2px;  border-top-right-radius: 100%; }
+    .t3::after  { border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 100%; }
+    .t2::after  { border-bottom-width: 2px; border-left-width: 2px;  border-bottom-left-radius: 100%; }
+    .t1a::after { border-top-width: 2px; border-left-width: 2px;   border-top-left-radius: 100%; }
+    .t1b::after { border-top-width: 2px; border-right-width: 2px;  border-top-right-radius: 100%; }
+
+    .n { position: absolute; top: 10px; left: 12px; font-family: var(--mono); font-size: 12px; color: var(--gold); }
+    .tile h2 { margin: 0 0 8px; font-size: clamp(20px, 2.6vw, 34px); font-weight: 800; line-height: 1.1; }
+    .t5 h2, .t3 h2 { font-size: clamp(16px, 1.8vw, 22px); }
+    .tile p { margin: 0; font-size: clamp(13px, 1.2vw, 16px); line-height: 1.55; color: var(--muted); max-width: 30em; }
+    .tags { margin-top: 12px !important; font-family: var(--mono); font-size: 12px !important; color: var(--prussian) !important; }
+    .t2, .t1a, .t1b { justify-content: center; align-items: center; text-align: center; padding: 4px; }
+    .t2 span { font-size: clamp(14px, 1.4vw, 18px); font-weight: 700; }
+    .t1a span, .t1b span { font-size: clamp(14px, 1.6vw, 20px); color: var(--seal); }
+    .placeholder h2 { color: var(--muted); }
+
+    /* small screens: forget the grid, keep the order */
+    @media (max-width: 760px) {
+      .golden { display: flex; flex-direction: column; aspect-ratio: auto; border: 0; background: none; gap: 14px; }
+      .tile { margin: 0; min-height: 120px; padding-top: 38px; background: rgba(251, 246, 234, .45); }
+      .tile::after, .t1a, .t1b { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="seal" href="./" aria-label="mimi flores, home">mf</a>
+    <nav aria-label="Main">
+      <a href="projects.html" aria-current="page">projects</a>
+      <a href="up-to.html">what im up to</a>
+      <a href="life.html">life!</a>
+      <a href="contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <p class="kicker">8 · 5 · 3 · 2 · 1 · 1</p>
+    <h1 class="title">projects</h1>
+    <p class="lede">Things I've built, analyzed, and modeled. The biggest square goes to whatever I'm proudest of right now.</p>
+
+    <section class="golden" aria-label="Projects">
+      <a class="tile t8" href="https://github.com/Danielchf2006/Divvy-riders-">
+        <span class="n">F₆ = 8</span>
+        <h2>Divvy riders</h2>
+        <p>A team project for STAT 303-1 looking at who rides Chicago's Divvy bikes, and when and where. <!-- add your own one-line finding here --></p>
+        <p class="tags">python · pandas · quarto</p>
+      </a>
+      <a class="tile t5 placeholder" href="#">
+        <span class="n">F₅ = 5</span>
+        <h2>next project</h2>
+        <p>Swap in a title, one sentence, and a link.</p>
+      </a>
+      <a class="tile t3 placeholder" href="#">
+        <span class="n">F₄ = 3</span>
+        <h2>another one</h2>
+        <p>Room for a short one.</p>
+      </a>
+      <a class="tile t2" href="resume.pdf"><span>résumé ↗</span></a>
+      <div class="tile t1a" aria-hidden="true"><span>φ</span></div>
+      <div class="tile t1b" aria-hidden="true"><span>∞</span></div>
+    </section>
+  </main>
+
+  <div class="shore" aria-hidden="true">
+    <div class="w w1"><svg viewBox="0 0 2400 110" preserveAspectRatio="none"><path fill="#8fb0c6" d="M0 55 Q75 33 150 55 T300 55 T450 55 T600 55 T750 55 T900 55 T1050 55 T1200 55 T1350 55 T1500 55 T1650 55 T1800 55 T1950 55 T2100 55 T2250 55 T2400 55 L2400 110 L0 110Z"/></svg></div>
+    <div class="w w2"><svg viewBox="0 0 2400 110" preserveAspectRatio="none"><path fill="#1f4e79" d="M0 75 Q60 57 120 75 T240 75 T360 75 T480 75 T600 75 T720 75 T840 75 T960 75 T1080 75 T1200 75 T1320 75 T1440 75 T1560 75 T1680 75 T1800 75 T1920 75 T2040 75 T2160 75 T2280 75 T2400 75 L2400 110 L0 110Z"/></svg></div>
+  </div>
+</body>
+</html>
