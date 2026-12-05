@@ -31,6 +31,8 @@
     .body { font-size: clamp(17px, 1.9vw, 20px); line-height: 1.85; }
     .body p { margin: 0 0 1.1em; }
     .body a { color: var(--prussian); }
+    .note { margin: 0 0 2.2em; padding: 4px 0 4px 22px; border-left: 2px solid var(--gold); font-style: italic; color: var(--muted); }
+    .note .note-label { font-family: var(--mono); font-style: normal; font-size: 13px; letter-spacing: .08em; color: var(--gold); margin-bottom: .6em; }
     .mark { display: block; margin: 34px auto 0; color: var(--gold); text-align: center; font-family: var(--mono); letter-spacing: .3em; }
   </style>
 </head>
@@ -69,6 +71,26 @@
   // ---------- your updates: newest first. each paragraph is one string. ----------
   const POSTS = [
     {
+      id: 'queton', title: 'Queton', date: 'oct 2026',
+      noteLabel: 'a note, dec 2026',
+      note: [
+        "I'm not usually a sappy person, but the last few months have been very hard for my family and me. We unexpectedly lost my grandfather on October 13th, 2026, and his death has affected every part of my life. Everything I do, and all the amazing opportunities I've been blessed with, would have been impossible without the support of my family. This is the eulogy I wrote and delivered for him. I felt it was important to share because he and the rest of my grandparents are a fundamental part of who I am today. I hope he has found peace and knows how much my heart still hurts without him here with me. I still think about him every single day.",
+        "For my friends who are also dealing with grief, I am always willing to talk. Like I said, I'm usually a very happy person and hardly ever talk about things like this, so if this comes as a shock, it's probably because I never really told anyone. Grief is not linear, and everyone heals differently. I am nowhere near done healing from this loss, but I'm on my way. The last stage of love is grief, and while I am devastated, I am so lucky to have loved someone so much that his memory lives with me forever.",
+      ],
+      body: [
+        "For those of you who don’t know me, I am Anjeli Noémi, or as my family calls me Mimi, and I am Mario’s first and oldest grandchild.",
+        "If you know Kyra and me, you know how much we love our family, especially our grandparents. We were especially fortunate to grow up with all four of them ever present in our lives. I have so many memories of my grandmother Emma and my grandfather Mario who we called Queton and watching QBO on a small TV at their kitchen table while they cooked papitas con huevitos. They would come over every single weekend to our house, and Queton’s signature whistle and loud voice as he said hi to my dad and the dogs served as my weekend alarm clock.",
+        "As I got older and school got busier, one thing remained constant: the weekends we shared with our grandparents. When Emma got sick, it was an incredibly difficult time for our family, but even so, we pushed through and continued to spend as much time as we could together.",
+        "If you know me, you know how many dreams I had growing up: a dream to go to a top 10, a dream to get into Northwestern, a dream to get straight A’s, the list goes on. But what I never really tell people is that my biggest dream of all was always to make my grandparents happy.",
+        "While I got to grow up going to a great high school, an amazing college, and traveling all over the world with my loving family, I know this was only possible because of the hardships and battles fought by my grandparents to make their way in America.",
+        "When I was choosing where to go to college, I traveled all over the country looking at some of the most elite institutions in the world. But ever since Emma died, I knew that if I left, there would be a hole in my heart from the pain of leaving my grandparents.",
+        "I cherish the memories I have of Queton with everything in my heart and soul. I am so fortunate to have grown up with him, and that he got to see so many milestones for me over nearly 20 years.",
+        "Queton had a way of making everyone feel like family. When we went to Cabo together, all the workers knew him by name, and everyone was so excited to see him, even if it was just once a year. And I was lucky enough to see him at least once a week for my whole life. We never had to argue about spending holidays apart between the two sides of the family, because he loved my mom and her family Mamas, Humbe, Vane, Ferny, and even Kyra’s best friend Alyssa, just as much as he loved us. We were always one big happy family, and in his eyes, blood or not, we were all his.",
+        "Losing a family member is never easy, and it’s even harder when you never see it coming. There are so many regrets I have, like wishing I had called him just one more time, or hugging him just a little tighter on Sunday when we all got together one last time to celebrate my mom’s birthday. I am grateful that I came home that weekend to see him. But I think my biggest regret of all is never telling Queton or any of my grandparents that I always had a vision of graduating from Northwestern, and giving my diploma to them as a symbol of gratitude for all their years of love and sacrifice. I pictured the 3 of them, with Emma in spirit, finding somewhere to hang it up as a reminder of the love we shared, the battles fought and won, and gratitude for the blessings we had.",
+        "Queton, tu luz brillaba con tanta intensidad en mi alma y tu sonrisa iluminaba cada cuarto. Me hacías sentir tan segura y sabía que podía acudir a ti con cualquier problema que tuviera. Sé que ahora estás con Emma y espero que estés en paz, sabiendo que están juntos y esperándonos. Nada de lo que diga podría hacer justicia al amor y la gratitud que siento por ti. Ojalá pudiera escucharte llamarme tu “morena bella” y a Kyra tu “Kyrita bella” solo una vez más. Hasta que nos volvamos a ver, Queton, sé que me estarás esperando. Te amaré por siempre y más.",
+      ],
+    },
+    {
       id: 'fall-quarter', title: 'this fall quarter', date: 'fall 2026',
       body: ['coming soon!'],
     },
@@ -103,7 +125,7 @@
     li.innerHTML = `<a class="entry" href="#${p.id}"><span class="num">${fib(POSTS.length - i)}</span><span class="t"></span><span class="d"></span><p class="peek"></p></a>`;
     li.querySelector('.t').textContent = p.title;
     li.querySelector('.d').textContent = p.date;
-    li.querySelector('.peek').textContent = p.body[0];
+    li.querySelector('.peek').textContent = (p.note || p.body)[0];
     list.appendChild(li);
   });
   function route() {
@@ -115,6 +137,12 @@
     document.getElementById('p-date').textContent = p.date;
     document.getElementById('p-title').textContent = p.title;
     const body = document.getElementById('p-body'); body.innerHTML = '';
+    if (p.note) {
+      const box = document.createElement('div'); box.className = 'note';
+      if (p.noteLabel) { const l = document.createElement('p'); l.className = 'note-label'; l.textContent = p.noteLabel; box.appendChild(l); }
+      p.note.forEach((t) => { const el = document.createElement('p'); el.textContent = t; box.appendChild(el); });
+      body.appendChild(box);
+    }
     p.body.forEach((t) => { const el = document.createElement('p'); el.textContent = t; body.appendChild(el); });
     scrollTo(0, 0);
   }
