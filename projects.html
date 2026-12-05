@@ -41,7 +41,7 @@
     .tile p { margin: 0; font-size: clamp(13px, 1.2vw, 16px); line-height: 1.55; color: var(--muted); max-width: 30em; }
     .tags { margin-top: 12px !important; font-family: var(--mono); font-size: 12px !important; color: var(--prussian) !important; }
     .t2, .t1a, .t1b { justify-content: center; align-items: center; text-align: center; padding: 4px; }
-    .t2 span { font-size: clamp(14px, 1.4vw, 18px); font-weight: 700; }
+    .t2 span { font-size: clamp(14px, 1.4vw, 18px); font-weight: 700; color: var(--muted); }
     .t1a span, .t1b span { font-size: clamp(14px, 1.6vw, 20px); color: var(--seal); }
     .placeholder h2 { color: var(--muted); }
 
@@ -67,7 +67,7 @@
   <main class="page">
     <p class="kicker">8 · 5 · 3 · 2 · 1 · 1</p>
     <h1 class="title">projects</h1>
-    <p class="lede">Things I've built, analyzed, and modeled. The biggest square goes to whatever I'm proudest of right now.</p>
+    <p class="lede">Things I've built and what I'm working on now. Most of my internship work was proprietary, so it can't live here, but I'm always happy to talk through the modeling techniques I used!</p>
 
     <section class="golden" aria-label="Projects">
       <a class="tile t8" href="https://github.com/Danielchf2006/Divvy-riders-">
@@ -76,17 +76,16 @@
         <p>A team project for STAT 303-1 looking at who rides Chicago's Divvy bikes, and when and where. <!-- add your own one-line finding here --></p>
         <p class="tags">python · pandas · quarto</p>
       </a>
-      <a class="tile t5 placeholder" href="#">
+      <a class="tile t5" href="resume.pdf">
         <span class="n">F₅ = 5</span>
-        <h2>next project</h2>
-        <p>Swap in a title, one sentence, and a link.</p>
+        <h2>résumé ↗</h2>
+        <p>Experience, coursework, and skills, all in one place.</p>
       </a>
-      <a class="tile t3 placeholder" href="#">
+      <div class="tile t3 placeholder">
         <span class="n">F₄ = 3</span>
-        <h2>another one</h2>
-        <p>Room for a short one.</p>
-      </a>
-      <a class="tile t2" href="resume.pdf"><span>résumé ↗</span></a>
+        <h2>coming soon!</h2>
+      </div>
+      <div class="tile t2 placeholder"><span>coming soon!</span></div>
       <div class="tile t1a" aria-hidden="true"><span>φ</span></div>
       <div class="tile t1b" aria-hidden="true"><span>∞</span></div>
     </section>
