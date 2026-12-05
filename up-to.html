@@ -69,23 +69,23 @@
   // ---------- your updates: newest first. each paragraph is one string. ----------
   const POSTS = [
     {
-      id: 'this-winter', title: 'this winter', date: 'dec 2026',
-      body: [
-        'Replace this with what you are up to right now: classes, recruiting, clubs, what you are reading, how Arsenal is doing.',
-        'Add a new update by copying this block to the top of the list and giving it a new id.',
-      ],
+      id: 'fall-quarter', title: 'this fall quarter', date: 'fall 2026',
+      body: ['coming soon!'],
     },
     {
-      id: 'fall-quarter', title: 'fall quarter', date: 'nov 2026',
-      body: [
-        'An older update. Keeping a few around makes a nice little timeline.',
-      ],
+      id: 'summer', title: 'summer', date: 'summer 2026',
+      body: ['coming soon!'],
+    },
+    {
+      id: 'first-year', title: 'first year @ NU', date: '2025–26',
+      body: ['coming soon!'],
     },
   ];
 
   // ---------- no need to edit below ----------
   const fib = (k) => { let a = 1, b = 1; for (let i = 1; i < k; i++) [a, b] = [b, a + b]; return a; };
   const list = document.getElementById('list');
+  if (!POSTS.length) list.outerHTML = '<p class="lede">coming soon!</p>';
   POSTS.forEach((p, i) => {
     const li = document.createElement('li');
     li.innerHTML = `<a class="entry" href="#${p.id}"><span class="num">${fib(POSTS.length - i)}</span><span class="t"></span><span class="d"></span><p class="peek"></p></a>`;
