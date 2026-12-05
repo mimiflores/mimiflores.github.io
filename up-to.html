@@ -18,7 +18,7 @@
     .entry { display: grid; grid-template-columns: 3.2em 1fr auto; gap: 6px 16px; align-items: baseline; padding: 22px 2px; text-decoration: none; color: inherit; }
     .entry .num { font-family: var(--mono); font-size: 13px; color: var(--gold); }
     .entry .t { font-size: clamp(21px, 2.6vw, 28px); font-weight: 700; line-height: 1.2;
-      text-decoration: underline wavy transparent; text-decoration-thickness: 1.5px; text-underline-offset: 7px; transition: text-decoration-color .25s; }
+      text-decoration: underline solid transparent; text-decoration-thickness: 1.5px; text-underline-offset: 7px; transition: text-decoration-color .25s; }
     .entry .d { font-family: var(--mono); font-size: 13px; color: var(--muted); white-space: nowrap; }
     .entry .peek { grid-column: 2 / 4; margin: 0; font-size: 16px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .entry:hover .t, .entry:focus-visible .t { text-decoration-color: var(--wave); }
