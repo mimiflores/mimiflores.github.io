@@ -98,7 +98,7 @@
     const p = POSTS.find((x) => x.id === location.hash.slice(1));
     document.getElementById('index').hidden = !!p;
     document.getElementById('piece').hidden = !p;
-    if (!p) { document.title = 'what im up to · mimi flores'; return; }
+    if (!p) { document.title = "what i'm up to · mimi flores"; return; }
     document.title = `${p.title} · mimi flores`;
     document.getElementById('p-date').textContent = p.date;
     document.getElementById('p-title').textContent = p.title;
