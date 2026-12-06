@@ -31,6 +31,9 @@
     .body { font-size: clamp(17px, 1.9vw, 20px); line-height: 1.85; }
     .body p { margin: 0 0 1.1em; }
     .body a { color: var(--prussian); }
+    .body ul { margin: 0 0 1.1em; padding-left: 1.2em; }
+    .body li { margin: 0 0 .35em; }
+    .body li::marker { color: var(--gold); }
     .body h2 { font-size: 1.15em; font-weight: 700; margin: 2em 0 .8em; }
     .note { margin: 0 0 2.2em; padding: 4px 0 4px 22px; border-left: 2px solid var(--gold); font-style: italic; color: var(--muted); }
     .note .note-label { font-family: var(--mono); font-style: normal; font-size: 13px; letter-spacing: .08em; color: var(--gold); margin-bottom: .6em; }
@@ -126,7 +129,29 @@
     },
     {
       id: 'first-year', title: 'first year @ NU', date: '2025–26',
-      body: ['coming soon!'],
+      body: [
+        "My first year at Northwestern in a nutshell: I made so, so, so many friends, tried a lot of new food, and learned more than I could have imagined. I also realized pretty quickly that Northwestern was going to be a lot harder than I thought, but I'm better for it.",
+        "## coursework",
+        "relevant:",
+        "- MATH 290-1, 2, 3: MENU Linear Algebra & Multivariable Calculus",
+        "- COMP_SCI 111: Fundamentals of Computer Programming",
+        "- COMP_SCI 150: Fundamentals of Computer Programming 1.5",
+        "- STAT 202: Intro to Statistics & Data Science",
+        "- ECON 201: Intro to Macroeconomics",
+        "not relevant but still cool:",
+        "- PHIL 101: First-Year Writing Seminar — Is Beauty in the Eye of the Beholder?",
+        "- ENGLISH 101: College Seminar — Trees",
+        "- ENGLISH 214: Intro to Film and Its Literatures",
+        "- HISTORY 200: American Religious History",
+        "- PSYCH 110: Intro to Psychology",
+        "## clubs",
+        "- Association for Women in Mathematics",
+        "- NU Dance Marathon: this year we supported the Bear Necessities Pediatric Cancer Foundation. By the end of the year, I was named Dancer Relations Chair, and we chose GiGi's Playhouse as next year's beneficiary!",
+        "- Club Water Polo: I was named treasurer! I also went on my first trip without my family, to Case Western in Ohio with the team, and we hosted a home tournament, which was super fun.",
+        "- ATLAS Social Committee",
+        "## and…",
+        "I secured a summer internship!!! (more on that in the next post)",
+      ],
     },
     {
       id: 'why-arsenal', title: 'my why Arsenal', date: 'may 2024',
@@ -169,7 +194,13 @@
       p.note.forEach((t) => { const el = document.createElement('p'); el.textContent = t; box.appendChild(el); });
       body.appendChild(box);
     }
+    let ul = null;
     p.body.forEach((t) => {
+      if (t.startsWith('- ')) {
+        if (!ul) { ul = document.createElement('ul'); body.appendChild(ul); }
+        const li = document.createElement('li'); li.textContent = t.slice(2); ul.appendChild(li); return;
+      }
+      ul = null;
       const h = t.startsWith('## '); const el = document.createElement(h ? 'h2' : 'p');
       el.textContent = h ? t.slice(3) : t; body.appendChild(el);
     });
