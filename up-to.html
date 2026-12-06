@@ -12,6 +12,7 @@
   <style>
     main.page { max-width: 760px; }
     [hidden] { display: none !important; }
+    .sec { margin: 46px 0 12px; font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--gold); }
     .list { list-style: none; margin: 0; padding: 0; counter-reset: fib; }
     .list li { border-top: 1px solid rgba(22, 34, 61, .2); }
     .list li:last-child { border-bottom: 1px solid rgba(22, 34, 61, .2); }
@@ -55,7 +56,10 @@
     <section id="index">
       <p class="kicker" style="text-transform: none">updates!</p>
       <h1 class="title">what i'm up to</h1>
-      <ul class="list" id="list"></ul>
+      <h2 class="sec">school &amp; work</h2>
+      <ul class="list" id="list-work"></ul>
+      <h2 class="sec">life</h2>
+      <ul class="list" id="list-life"></ul>
     </section>
     <article class="piece" id="piece" hidden>
       <a class="back" href="#">← all updates</a>
@@ -75,7 +79,7 @@
   // ---------- your updates: newest first. each paragraph is one string. ----------
   const POSTS = [
     {
-      id: 'queton', title: 'Queton', date: 'oct 2026',
+      id: 'queton', section: 'life', title: 'Queton', date: 'oct 2026',
       noteLabel: 'a note, dec 2026',
       note: [
         "I'm not usually a sappy person, but the last few months have been very hard for my family and me. We unexpectedly lost my grandfather on October 13th, 2026, and his death has affected every part of my life. Everything I do, and all the amazing opportunities I've been blessed with, would have been impossible without the support of my family. This is the eulogy I wrote and delivered for him. I felt it was important to share because he and the rest of my grandparents are a fundamental part of who I am today. I hope he has found peace and knows how much my heart still hurts without him here with me. I still think about him every single day.",
@@ -95,7 +99,7 @@
       ],
     },
     {
-      id: 'fall-quarter', title: 'this fall quarter', date: 'fall 2026',
+      id: 'fall-quarter', section: 'work', title: 'this fall quarter', date: 'fall 2026',
       body: [
         "what i did this fall!",
         "## highlights",
@@ -116,7 +120,7 @@
       ],
     },
     {
-      id: 'summer', title: 'summer', date: 'summer 2026',
+      id: 'summer', section: 'work', title: 'summer', date: 'summer 2026',
       body: [
         "This summer I interned at Lakeview Investment Group. My project focused on estimating the value of closed-end funds using baskets of ETFs. I built an automated pipeline that handled basket selection, evaluated models out-of-sample so performance reflected real-world use, and presented the results in a dashboard designed to be read at a glance. I also designed it to be easily extended as new funds, data, and model types were added.",
         "What I valued most about this project was the chance to work on a data science problem from the ground up. I started with a real question and an idea for a solution, and from there was able to work through understanding the databases, selecting a starting basket, building the selection methodology, creating the evaluation scheme, and formatting a dashboard. Getting to move through the full loop rather than inheriting a clean problem statement was one of the most instructive parts of the internship, and I loved the problem solving it demanded.",
@@ -124,7 +128,7 @@
       ],
     },
     {
-      id: 'beauty-beholder', title: 'Is Beauty in the Eye of the Beholder?', date: 'mar 2026',
+      id: 'beauty-beholder', section: 'work', title: 'Is Beauty in the Eye of the Beholder?', date: 'mar 2026',
       noteLabel: 'a note',
       note: [
         "Final paper from my philosophy writing seminar: Is Beauty in the Eye of the Beholder? I never expected to enjoy this class as much as I did, so I wanted to share it to have something to look back on and remember!",
@@ -149,7 +153,7 @@
       ],
     },
     {
-      id: 'first-year', title: 'first year @ NU', date: '2025–26',
+      id: 'first-year', section: 'work', title: 'first year @ NU', date: '2025–26',
       body: [
         "My first year at Northwestern in a nutshell: I made so, so, so many friends, tried a lot of new food, and learned more than I could have imagined. I also realized pretty quickly that Northwestern was going to be a lot harder than I thought, but I'm better for it.",
         "## coursework",
@@ -175,7 +179,7 @@
       ],
     },
     {
-      id: 'why-arsenal', title: 'my why Arsenal', date: 'may 2024',
+      id: 'why-arsenal', section: 'life', title: 'my why Arsenal', date: 'may 2024',
       body: [
         "When I was born, the first gift I received was a small teddy bear with a red sweater, and on that sweater, there was a crest: the Arsenal crest. From the day I came to be on this Earth, I was destined to be an Arsenal fan. So much so that by the age of 7, I knew I wanted to forego my Quinceañera to see a game at the Emirates instead.",
         "The older I got, the more fascinated I became with football. Not only did I become enthralled by the game itself, but by the players and managers, too. The English Premier League is home to twenty clubs, each with twenty-five players and one manager from all over the world. But the one who fascinated me the most was the greatest manager Arsenal ever had: Arsène Wenger.",
@@ -190,15 +194,18 @@
 
   // ---------- no need to edit below ----------
   const fib = (k) => { let a = 1, b = 1; for (let i = 1; i < k; i++) [a, b] = [b, a + b]; return a; };
-  const list = document.getElementById('list');
-  if (!POSTS.length) list.outerHTML = '<p class="lede">coming soon!</p>';
-  POSTS.forEach((p, i) => {
-    const li = document.createElement('li');
-    li.innerHTML = `<a class="entry" href="#${p.id}"><span class="num">${fib(POSTS.length - i)}</span><span class="t"></span><span class="d"></span><p class="peek"></p></a>`;
-    li.querySelector('.t').textContent = p.title;
-    li.querySelector('.d').textContent = p.date;
-    li.querySelector('.peek').textContent = (p.note || p.body)[0];
-    list.appendChild(li);
+  ['work', 'life'].forEach((sec) => {
+    const list = document.getElementById('list-' + sec);
+    const posts = POSTS.filter((p) => p.section === sec);
+    if (!posts.length) { list.outerHTML = '<p class="lede">coming soon!</p>'; return; }
+    posts.forEach((p, i) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<a class="entry" href="#${p.id}"><span class="num">${fib(posts.length - i)}</span><span class="t"></span><span class="d"></span><p class="peek"></p></a>`;
+      li.querySelector('.t').textContent = p.title;
+      li.querySelector('.d').textContent = p.date;
+      li.querySelector('.peek').textContent = (p.note || p.body)[0];
+      list.appendChild(li);
+    });
   });
   function route() {
     const p = POSTS.find((x) => x.id === location.hash.slice(1));
