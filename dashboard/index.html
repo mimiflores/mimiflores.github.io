@@ -25,6 +25,19 @@
   ul.news a:hover { text-decoration-color: var(--wave); }
   .meta { font-family: var(--mono); font-size:11px; color:var(--muted); margin-top:3px; }
   footer.note { font-family: var(--mono); font-size:11px; color:var(--muted); margin-top:48px; line-height:1.7; }
+  .track { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .pos { background: rgba(251,246,234,.7); border:1px solid var(--paper-2); border-radius:6px; padding:18px; display:flex; flex-direction:column; gap:8px; }
+  .pos-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .tick { font-size:24px; font-weight:800; }
+  .side { font-family: var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; padding:2px 6px; border-radius:3px; margin-left:6px; vertical-align:middle; }
+  .side.long { color:#2f6b3a; border:1px solid #2f6b3a; } .side.short { color:#9c3b2f; border:1px solid #9c3b2f; }
+  .co { font-family: var(--mono); font-size:11px; color:var(--muted); }
+  .price { font-size:26px; font-weight:800; font-variant-numeric: tabular-nums; }
+  .chg { font-family: var(--mono); font-size:12px; margin-left:6px; }
+  .good { color:#2f6b3a; } .bad { color:#9c3b2f; }
+  .pos h3 { font-family: var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin:6px 0 0; font-weight:500; }
+  .pos ul { margin:0; padding-left:1.1em; line-height:1.5; }
+  .pos p { margin:0; line-height:1.5; }
 </style>
 </head>
 <body>
@@ -44,6 +57,11 @@
 
   <h2>numbers to always know</h2>
   <div class="grid" id="cards"></div>
+
+
+  <h2>longs and shorts tracker</h2>
+  <p class="co" style="margin:-6px 0 14px">Goal: 3 longs and 3 shorts in different sectors. Prices are the previous trading day's close.</p>
+  <div class="track" id="track"></div>
 
   <div class="cols">
     <section><h2>retail stories</h2><ul class="news" id="retail"></ul></section>
@@ -120,6 +138,48 @@ Promise.all([
     if (!ul.children.length) ul.appendChild(el("li", "meta", "No stories yet — the first update runs on the next weekday morning."));
   });
 }).catch(() => { document.getElementById("updated").textContent = "No data yet. Run the “Daily market update” action once to fill this page."; });
+
+Promise.all([
+  fetch("data/watchlist.json", { cache: "no-store" }).then((r) => r.json()),
+  fetch("data/prices.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : { prices: {} }).catch(() => ({ prices: {} }))
+]).then(([wl, pr]) => {
+  const box = document.getElementById("track");
+  const fmt = (x) => "$" + x.toFixed(2);
+  const pct = (a, b) => ((a / b - 1) * 100);
+  const sign = (x) => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(1) + "%";
+  const list = (text) => { const ul = el("ul"); String(text || "").split("|").map((t) => t.trim()).filter(Boolean).forEach((t) => ul.appendChild(el("li", null, t))); return ul; };
+  wl.rows.forEach((r) => {
+    const series = (pr.prices && pr.prices[r.ticker]) || [];
+    const last = series[series.length - 1], prev = series[series.length - 2];
+    const isLong = r.side === "Long";
+    const card = el("article", "pos");
+    const head = el("div", "pos-head");
+    const left = el("div");
+    left.appendChild(el("span", "tick", r.ticker));
+    left.appendChild(el("span", "side " + (isLong ? "long" : "short"), r.side));
+    left.appendChild(el("div", "co", r.company + " · " + r.sector));
+    const right = el("div");
+    if (last) {
+      right.appendChild(el("span", "price", fmt(last.close)));
+      if (prev) {
+        const d = pct(last.close, prev.close), helps = isLong ? d >= 0 : d < 0;
+        right.appendChild(el("span", "chg " + (helps ? "good" : "bad"), sign(d)));
+      }
+      const back = series.length > 21 ? series[series.length - 22] : null;
+      const tail = back ? " · 1 mo " + sign(pct(last.close, back.close)) : "";
+      right.appendChild(el("div", "co", "Close " + last.date + tail));
+    }
+    head.append(left, right);
+    card.appendChild(head);
+    const sp = spark(series.map((x) => x.close));
+    if (sp) card.appendChild(sp);
+    card.appendChild(el("p", null, r.trend));
+    card.appendChild(el("h3", null, "my claims")); card.appendChild(list(r.claims));
+    card.appendChild(el("h3", null, "what to watch")); card.appendChild(list(r.watch));
+    card.appendChild(el("h3", null, "main risk")); card.appendChild(el("p", null, r.risk));
+    box.appendChild(card);
+  });
+}).catch(() => { document.getElementById("track").appendChild(el("p", "co", "Tracker data not found yet.")); });
 </script>
 </body>
 </html>

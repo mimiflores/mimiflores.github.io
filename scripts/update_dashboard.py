@@ -83,6 +83,51 @@ def news(query, n=6):
     return out
 
 
+def yahoo_closes(ticker):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?range=3mo&interval=1d"
+    data = json.loads(get(url))["chart"]["result"][0]
+    stamps = data.get("timestamp") or []
+    closes = data["indicators"]["quote"][0].get("close") or []
+    out = []
+    for t, c in zip(stamps, closes):
+        if c is None:
+            continue
+        day = dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
+        out.append({"date": day, "close": round(float(c), 2)})
+    return out
+
+
+def stooq_closes(ticker):
+    text = get(f"https://stooq.com/q/d/l/?s={ticker.lower()}.us&i=d")
+    rows = [r for r in csv.DictReader(io.StringIO(text)) if r.get("Close") not in (None, "", "N/D")]
+    return [{"date": r["Date"], "close": round(float(r["Close"]), 2)} for r in rows[-65:]]
+
+
+def update_prices(errors):
+    """Previous closes for the watchlist tickers; keeps the old series if both sources fail."""
+    wl_path = os.path.join(DATA, "watchlist.json")
+    pr_path = os.path.join(DATA, "prices.json")
+    if not os.path.exists(wl_path):
+        return
+    tickers = [r["ticker"] for r in json.load(open(wl_path))["rows"]]
+    old = json.load(open(pr_path))["prices"] if os.path.exists(pr_path) else {}
+    prices = {}
+    for t in tickers:
+        series = []
+        for fetch in (yahoo_closes, stooq_closes):
+            try:
+                series = fetch(t)
+                if len(series) >= 2:
+                    break
+            except Exception as e:
+                errors.append(f"prices {t} via {fetch.__name__}: {e}")
+        if len(series) < 2:
+            series = old.get(t, [])
+        prices[t] = series[-65:]
+    with open(pr_path, "w") as f:
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "prices": prices}, f, indent=1)
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     macro, errors = [], []
@@ -109,6 +154,7 @@ def main():
         headlines[group] = items[:15]
 
     os.makedirs(DATA, exist_ok=True)
+    update_prices(errors)
     with open(os.path.join(DATA, "latest.json"), "w") as f:
         json.dump({"updated": now.isoformat(timespec="seconds"), "macro": macro,
                    "headlines": headlines, "errors": errors}, f, indent=1)
