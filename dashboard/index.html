@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>market dashboard · mimi flores</title>
+<meta name="description" content="Daily market snapshot: rates, inflation, yields and headlines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  h2 { font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; margin: 48px 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card { background: rgba(251,246,234,.7); border:1px solid var(--paper-2); border-radius:6px; padding:16px; }
+  .label { font-family: var(--mono); font-size:12px; letter-spacing:.06em; color:var(--muted); }
+  .value { font-size: 32px; font-weight: 800; line-height:1.2; margin:6px 0 2px; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .asof { font-family: var(--mono); font-size:11px; color:var(--muted); }
+  svg.spark { width:100%; height:32px; display:block; margin-top:8px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:20px; }
+  ul.news { list-style:none; margin:0; padding:0; background: rgba(251,246,234,.7); border:1px solid var(--paper-2); border-radius:6px; }
+  ul.news li { padding:12px 16px; border-bottom:1px solid var(--paper-2); line-height:1.45; }
+  ul.news li:last-child { border-bottom:none; }
+  ul.news a { color:var(--ink); text-decoration: underline solid transparent; text-underline-offset: 4px; transition: text-decoration-color .2s; }
+  ul.news a:hover { text-decoration-color: var(--wave); }
+  .meta { font-family: var(--mono); font-size:11px; color:var(--muted); margin-top:3px; }
+  footer.note { font-family: var(--mono); font-size:11px; color:var(--muted); margin-top:48px; line-height:1.7; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="seal" href="../" aria-label="mimi flores, home">mf</a>
+  <nav aria-label="Main">
+    <a href="../projects.html">projects</a>
+    <a href="../up-to.html">what i'm up to</a>
+    <a href="../life.html">life!</a>
+    <a href="../contact.html">contact</a>
+  </nav>
+</header>
+<main class="page">
+  <p class="kicker">markets · updated every weekday</p>
+  <h1 class="title">market dashboard</h1>
+  <p class="lede" id="updated">Loading…</p>
+
+  <h2>numbers to always know</h2>
+  <div class="grid" id="cards"></div>
+
+  <div class="cols">
+    <section><h2>retail stories</h2><ul class="news" id="retail"></ul></section>
+    <section><h2>big headlines</h2><ul class="news" id="markets"></ul></section>
+  </div>
+
+  <footer class="note">Data: FRED (Federal Reserve Bank of St. Louis) and Google News, pulled by a GitHub Action every weekday morning. Daily history: <a class="inline" href="data/history.csv">history.csv</a>.</footer>
+</main>
+<script>
+const SHOW = [
+  ["fed", "Fed funds rate"], ["cpi_yoy", "CPI inflation, y/y", "%"], ["core_pce_yoy", "Core PCE, y/y", "%"],
+  ["unemployment", "Unemployment rate", "%"], ["ust10", "10-year Treasury", "%"], ["ust2", "2-year Treasury", "%"],
+  ["mortgage30", "30-year mortgage", "%"], ["sp500", "S&P 500", ""]
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const safe = (u) => /^https?:\/\//.test(u || "") ? u : null;
+
+function spark(values) {
+  const v = values.filter((x) => Number.isFinite(x));
+  if (v.length < 2) return null;
+  const min = Math.min(...v), max = Math.max(...v), w = 200, h = 32;
+  const pts = v.map((x, i) => `${(i / (v.length - 1)) * w},${max === min ? h / 2 : h - ((x - min) / (max - min)) * (h - 4) - 2}`).join(" ");
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
+  s.setAttribute("viewBox", `0 0 ${w} ${h}`); s.setAttribute("preserveAspectRatio", "none"); s.setAttribute("class", "spark");
+  s.setAttribute("role", "img"); s.setAttribute("aria-label", `Trend over ${v.length} days`);
+  const p = document.createElementNS(ns, "polyline");
+  p.setAttribute("points", pts); p.setAttribute("fill", "none"); p.setAttribute("stroke", "var(--prussian)"); p.setAttribute("stroke-width", "2"); p.setAttribute("vector-effect", "non-scaling-stroke");
+  s.appendChild(p); return s;
+}
+
+function parseCSV(text) {
+  const [head, ...lines] = text.trim().split("\n");
+  const cols = head.split(",");
+  return lines.map((l) => Object.fromEntries(l.split(",").map((c, i) => [cols[i], c])));
+}
+
+Promise.all([
+  fetch("data/latest.json", { cache: "no-store" }).then((r) => r.json()),
+  fetch("data/history.csv", { cache: "no-store" }).then((r) => r.ok ? r.text() : "").catch(() => "")
+]).then(([d, hist]) => {
+  const updated = new Date(d.updated);
+  document.getElementById("updated").textContent = "Updated " + updated.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+  const by = Object.fromEntries(d.macro.map((m) => [m.id, m]));
+  const history = hist ? parseCSV(hist) : [];
+  const cards = document.getElementById("cards");
+  SHOW.forEach(([id, label, unit]) => {
+    const c = el("div", "card");
+    c.appendChild(el("div", "label", label));
+    let text = "—", asof = "";
+    if (id === "fed") {
+      const lo = by.fed_lower, hi = by.fed_upper;
+      if (lo && hi && lo.value != null && hi.value != null) { text = `${lo.value.toFixed(2)}–${hi.value.toFixed(2)}%`; asof = hi.as_of; }
+    } else if (by[id] && by[id].value != null) {
+      const v = by[id].value;
+      text = id === "sp500" ? Math.round(v).toLocaleString() : v.toFixed(id.endsWith("yoy") || id === "unemployment" ? 1 : 2) + unit;
+      asof = by[id].as_of;
+    }
+    c.appendChild(el("div", "value", text));
+    c.appendChild(el("div", "asof", asof ? "As of " + asof : ""));
+    const key = id === "fed" ? "fed_upper" : id;
+    const sp = spark(history.map((r) => parseFloat(r[key])));
+    if (sp) c.appendChild(sp);
+    cards.appendChild(c);
+  });
+  ["retail", "markets"].forEach((g) => {
+    const ul = document.getElementById(g);
+    (d.headlines[g] || []).forEach((h) => {
+      const li = el("li"); const u = safe(h.link);
+      if (u) { const a = el("a", null, h.title); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; li.appendChild(a); }
+      else li.appendChild(el("span", null, h.title));
+      li.appendChild(el("div", "meta", [h.source, h.published ? new Date(h.published).toLocaleDateString() : ""].filter(Boolean).join(" · ")));
+      ul.appendChild(li);
+    });
+    if (!ul.children.length) ul.appendChild(el("li", "meta", "No stories yet — the first update runs on the next weekday morning."));
+  });
+}).catch(() => { document.getElementById("updated").textContent = "No data yet. Run the “Daily market update” action once to fill this page."; });
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+ "updated": "2026-12-28T02:30:00+00:00",
+ "macro": [
+  {
+   "id": "fed_upper",
+   "series": "DFEDTARU",
+   "label": "Fed funds target (upper)",
+   "value": 4.25,
+   "as_of": "2026-12-10",
+   "source": "https://fred.stlouisfed.org/series/DFEDTARU"
+  },
+  {
+   "id": "fed_lower",
+   "series": "DFEDTARL",
+   "label": "Fed funds target (lower)",
+   "value": 4.0,
+   "as_of": "2026-12-10",
+   "source": "https://fred.stlouisfed.org/series/DFEDTARL"
+  },
+  {
+   "id": "cpi_yoy",
+   "series": "CPIAUCSL",
+   "label": "CPI inflation, y/y",
+   "value": 3.7,
+   "as_of": "2026-11-01",
+   "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
+  },
+  {
+   "id": "core_pce_yoy",
+   "series": "PCEPILFE",
+   "label": "Core PCE, y/y",
+   "value": 3.4,
+   "as_of": "2026-11-01",
+   "source": "https://fred.stlouisfed.org/series/PCEPILFE"
+  },
+  {
+   "id": "unemployment",
+   "series": "UNRATE",
+   "label": "Unemployment rate",
+   "value": 4.0,
+   "as_of": "2026-11-01",
+   "source": "https://fred.stlouisfed.org/series/UNRATE"
+  },
+  {
+   "id": "ust10",
+   "series": "DGS10",
+   "label": "10-year Treasury yield",
+   "value": 4.98,
+   "as_of": "2026-12-18",
+   "source": "https://fred.stlouisfed.org/series/DGS10"
+  },
+  {
+   "id": "ust2",
+   "series": "DGS2",
+   "label": "2-year Treasury yield",
+   "value": 4.72,
+   "as_of": "2026-12-15",
+   "source": "https://fred.stlouisfed.org/series/DGS2"
+  },
+  {
+   "id": "mortgage30",
+   "series": "MORTGAGE30US",
+   "label": "30-year mortgage rate",
+   "value": 7.21,
+   "as_of": "2026-12-24",
+   "source": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  },
+  {
+   "id": "sp500",
+   "series": "SP500",
+   "label": "S&P 500",
+   "value": 7430.93,
+   "as_of": "2026-12-24",
+   "source": "https://fred.stlouisfed.org/series/SP500"
+  }
+ ],
+ "headlines": {
+  "retail": [
+   {
+    "title": "Holiday sales up 5.7%, the strongest season since 2022; online far outpaces stores",
+    "link": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+    "source": "Mastercard",
+    "published": "2026-12-22T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Visa says holiday spending is on pace to beat its 4.5% forecast",
+    "link": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/",
+    "source": "Anchorage Daily News (AP)",
+    "published": "2026-12-22T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "NRF stands by its 4.2% holiday growth forecast as shoppers hunt for value",
+    "link": "https://nrf.com/blog/consumers-remain-resilient-as-holiday-shopping-enters-the-home-stretch",
+    "source": "NRF",
+    "published": "2026-12-16T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "November retail sales: clothing stores up 2% as gas station sales fall",
+    "link": "https://axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping",
+    "source": "Axios",
+    "published": "2026-12-16T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Urban Outfitters posts a record quarter, then sells off on traffic and margin worries",
+    "link": "https://marketbeat.com/articles/urban-outfitters-is-down-18-is-wall-street-too-pessimistic",
+    "source": "MarketBeat",
+    "published": "2026-11-24T12:00:00Z",
+    "query": "seed"
+   }
+  ],
+  "markets": [
+   {
+    "title": "S&P 500 closes at a six-week high as the US and China extend their trade truce to July 2027",
+    "link": "https://www.bbntimes.com/financial/s-p-500-rises-0-71-to-7-430-93-on-christmas-eve-as-us-china-truce-opens-the-santa-claus-rally-window",
+    "source": "BBN Times",
+    "published": "2026-12-24T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "30-year mortgage rate ticks back up to 7.21%",
+    "link": "https://freddiemac.com/pmms",
+    "source": "Freddie Mac",
+    "published": "2026-12-24T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Core PCE inflation rises to 3.4%, its highest in three years",
+    "link": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+    "source": "StockAnalysis",
+    "published": "2026-12-23T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Lennar profit falls 97% as new orders drop 20%",
+    "link": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+    "source": "StockAnalysis",
+    "published": "2026-12-16T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Homebuilder sentiment matches a 15-year low",
+    "link": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/",
+    "source": "CRE Daily",
+    "published": "2026-12-16T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Cost to insure Oracle's debt hits a record above 400 basis points",
+    "link": "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning",
+    "source": "TIKR",
+    "published": "2026-12-11T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Fed raises rates to 4.00\u20134.25% and signals two more hikes in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "source": "Federal Reserve",
+    "published": "2026-12-09T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Economy unexpectedly sheds 6,000 jobs in November; unemployment dips to 4.0%",
+    "link": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+    "source": "StockAnalysis",
+    "published": "2026-12-04T12:00:00Z",
+    "query": "seed"
+   },
+   {
+    "title": "Democrats plan a wave of AI and data-center bills for the new Congress",
+    "link": "https://www.cdomagazine.tech/us-federal-news-bureau/democrats-prepare-new-ai-legislation-targeting-model-safety-and-rapid-expansion",
+    "source": "CDO Magazine",
+    "published": "2026-11-06T12:00:00Z",
+    "query": "seed"
+   }
+  ]
+ },
+ "errors": []
+}
