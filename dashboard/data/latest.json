@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T02:30:00+00:00",
+ "updated": "2026-12-28T22:35:03+00:00",
  "macro": [
   {
    "id": "fed_upper",
    "series": "DFEDTARU",
    "label": "Fed funds target (upper)",
    "value": 4.25,
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-28",
    "source": "https://fred.stlouisfed.org/series/DFEDTARU"
   },
   {
@@ -14,7 +14,7 @@
    "series": "DFEDTARL",
    "label": "Fed funds target (lower)",
    "value": 4.0,
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-28",
    "source": "https://fred.stlouisfed.org/series/DFEDTARL"
   },
   {
@@ -45,16 +45,16 @@
    "id": "ust10",
    "series": "DGS10",
    "label": "10-year Treasury yield",
-   "value": 4.98,
-   "as_of": "2026-12-18",
+   "value": 5.04,
+   "as_of": "2026-12-24",
    "source": "https://fred.stlouisfed.org/series/DGS10"
   },
   {
    "id": "ust2",
    "series": "DGS2",
    "label": "2-year Treasury yield",
-   "value": 4.72,
-   "as_of": "2026-12-15",
+   "value": 4.85,
+   "as_of": "2026-12-24",
    "source": "https://fred.stlouisfed.org/series/DGS2"
   },
   {
@@ -77,104 +77,216 @@
  "headlines": {
   "retail": [
    {
-    "title": "Holiday sales up 5.7%, the strongest season since 2022; online far outpaces stores",
-    "link": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-    "source": "Mastercard",
-    "published": "2026-12-22T12:00:00Z",
-    "query": "seed"
+    "title": "Kewanee retail sales climb 7.6% in third quarter of 2026",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTc3bENHZDNuZjlsamlkRW9qdlYyWUJkQjgxczR2eDlhLWllYWhaLXp6bTdUMThxdGY3bDZScDRtdVcwUzdqaEhfcWNnOXdYbVdaa1JhYUlaWWpNOW5FMWlSbUYtNkM4LUdsXzRQSkpJNWh2ZzBMM3FhejRTdnRQWkRSdlA0UzJN?oc=5",
+    "source": "Kewanee Voice",
+    "published": "Mon, 28 Dec 2026 14:50:35 GMT",
+    "query": "retail sales"
    },
    {
-    "title": "Visa says holiday spending is on pace to beat its 4.5% forecast",
-    "link": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/",
-    "source": "Anchorage Daily News (AP)",
-    "published": "2026-12-22T12:00:00Z",
-    "query": "seed"
+    "title": "State-by-State Retail Sales Up in September 2026",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXNoZHRqWksxSE5vcHNQRWpTR0g4XzlKSGFCTzFaOXk4VjBiaTV1VFdvLWlHWXo0UzRWMHcxUEE4ZnI5NUQtMnZ4X2E2Q0ZFeng1YUpQT2tPOV9MaEVwRXNYWVBmWnRtYUgwV0dLbkMyMmZ1YmYyU3hldjR3X19hbTg4LXNYdw?oc=5",
+    "source": "Hardware Retailing",
+    "published": "Mon, 28 Dec 2026 16:46:37 GMT",
+    "query": "retail sales"
    },
    {
-    "title": "NRF stands by its 4.2% holiday growth forecast as shoppers hunt for value",
-    "link": "https://nrf.com/blog/consumers-remain-resilient-as-holiday-shopping-enters-the-home-stretch",
-    "source": "NRF",
-    "published": "2026-12-16T12:00:00Z",
-    "query": "seed"
+    "title": "Japan\u2019s IP Grows in a Stumbling Sort of Way",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uSDQzT3pqT25PX0tLc05kZk95bHU2WjR0U0pnRmlCQ0p5dTlESEtfZWZ4WEJqMWp2SndZN0pOZ01YcUNHSlQtcFZDa1lleTlSR1hvR1VQYkZHQlluSlVUelM4NUVmaDhnOW5Kb09sTC1GOHRYeWpmNlFDemNiNFU?oc=5",
+    "source": "Haver Analytics",
+    "published": "Mon, 28 Dec 2026 21:51:55 GMT",
+    "query": "retail sales"
    },
    {
-    "title": "November retail sales: clothing stores up 2% as gas station sales fall",
-    "link": "https://axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping",
-    "source": "Axios",
-    "published": "2026-12-16T12:00:00Z",
-    "query": "seed"
+    "title": "Slovenia's retail sales up 4.4% y/y in Nov",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUVYVTFBR2M1ekkwNWRjY2dpLU1QQ25PdXAyVWNuUk9Sd0RmRUcySndHSGpsZEhSZE9Sa0t4Q3pmS0RkLU9RUmdZWGdzMmdJZjNwcjNFVUtNNnBYc2ZzUncxaHQtdWhibzlSUnQtU0N4NzBYajBmQjlscFUxZVhpWVVHOTRqSTA?oc=5",
+    "source": "SeeNews",
+    "published": "Mon, 28 Dec 2026 15:39:28 GMT",
+    "query": "retail sales"
    },
    {
-    "title": "Urban Outfitters posts a record quarter, then sells off on traffic and margin worries",
-    "link": "https://marketbeat.com/articles/urban-outfitters-is-down-18-is-wall-street-too-pessimistic",
+    "title": "Holiday Sales Rose on Paper, but Inflation and Returns Loom Large",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEZUdFd2NWoyNzgzM08tYVhRX3RUMFNXOF85eXFFOFYxM0lzUkZxNE11V3VnQUdKRGM3WFpQVDVlbDhDRVBKN1VXb0N6TkVHWHdwM0hhM2kwakU2YUpSN01CWHZnQ0ZRaE55UEFCOUR2N1E1dklkVG10ajN0YV9SUWxzTUhTaTItYl85TE5MM3psbUNjTC04T3dBLXd0YUxMVkVSQ19GckdPQ0FocjZ0SG94OTVraG9l?oc=5",
+    "source": "WWD",
+    "published": "Mon, 28 Dec 2026 16:41:22 GMT",
+    "query": "retail sales"
+   },
+   {
+    "title": "East Providence updates zoning to allow for retail cannabis sales",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd3FfMEtHbU5mZGdicGdyeHptcHR6RzU4WThJZFdieVFhRzF0ZnRISXhwQjdYSzJ1SjU3Mk14Uk1iUVBCWVdNejlKLW1ueDlhOGRpdjdCZjRQOS1sbTY0Mml3N2FBUFR1NjAwenZMbDgyLVZDNkdXODBuUkNjT3Z3QlBJR2l2T21CU1pXSFJSMFQ2aHQ2Qm1YaHAzdS1ZbkU5cVBRRA?oc=5",
+    "source": "EastBayRI.com",
+    "published": "Mon, 28 Dec 2026 18:00:00 GMT",
+    "query": "retail sales"
+   },
+   {
+    "title": "A Santa Claus Rally For Retail Stocks Despite Cuba Strike. This Is Why.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEM1MGlrZGhwZG5zemsydnlqN29venVtcDcxSjJJNGF4aW5GNE84cURlc2t4Vm9ubDNsc3NaSUpVSUx4YktNWmxFVjlFdkt1clh1Q2w5NXhtOTJKV0pLSGF3WFJnZllSTERfUmlzd05SODF5c08tbDJDYUh3bzRUbDZoSQ?oc=5",
+    "source": "Investor's Business Daily",
+    "published": "Mon, 28 Dec 2026 18:53:00 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
+    "source": "Barron's",
+    "published": "Mon, 28 Dec 2026 19:44:00 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Shopify is up 31.5% in December while other online retail stocks lag",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGZFYldRQkhQYlJieGhPaUNBZW1hWXFDSDhwd3JRbDdBalpGSHVDMUozWWoxb1BnaUVPelNxME8tSEZrSEJoZDJUM3RLREdZeHAtOFRTb2JXRWJLSUkxS0xtUjlaR3pHU0FraXhuU1lQQkllX3QxQXhmU0oxcmVIbnMxaDBDQQ?oc=5",
+    "source": "Opening Bell Daily",
+    "published": "Mon, 28 Dec 2026 11:46:14 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Retail Outlook 2027: Robust Consumer Economy And Sector Rotation Offer Support",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXhwZ0lWUzVsRnROWThFVTBfYWZiLVRLYlR6bE5rUnNmMHoxNWliT1hfR2ZreV8tRnpsUExsQjZ2RmtadnFQSE81RWw5WFZ5NkFOVGhCTk1LXzNjQW1rU0lpa0xlaTVXQ0x3NXcxMFY2Tm5HcWRKUUo4MWp2TlZtSVVvRmg0UmpHY1JKeWdNaVFGdGFBUjZTNkZxV2dGVGJGYW01cWZ1NHhpNjg4bld0RnEweUpxM0JvRXc?oc=5",
+    "source": "Seeking Alpha",
+    "published": "Mon, 28 Dec 2026 20:48:27 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Target, Best Buy And Kohl\u2019s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3RXTm9NMUJuSTZXbnhyZUVQdTZZMFZ3a18wYVNCUDh6SDFESHRER0hXQkFwUWVmc0MxYWpOZVVwSk9KMG55NnYxa3N3YWp3SGJ2R0Jwcl9Jd2Vjb28walRudklzM25jT2tIOGNselV5cUN4ZWs1V3RBMUFOQVFjV3JHVGI2SjJiRVZJczFUZnNHYmdEZGpJ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Mon, 28 Dec 2026 21:51:48 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "The high-end consumer will remain resilient in 2027, says TD Cowen's Jonna Kim",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnlaTnIzWUhrQVRCelpiTkk1T01lSzlqM2N4enBQRm8yWEVkcDRYRjJCdGViQkZ4cWFUYXE0eXc3Sy1rVFh0NVlhNGF4M2R0R3JGTjY2cXk2Ykt3Z3NJVjF4SEZLQzQwblFZcWUyTW00WEFWNzJmZTltOUZpeHBiVncyOG8yUDNOMjZiZXpXLXRMaXdFTHdHR0dNbDhZdGZ6UzExUjFOR0dBd1ZSZkRtWV9wQU16YzZSdDhn?oc=5",
+    "source": "CNBC",
+    "published": "Mon, 28 Dec 2026 20:46:27 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "The Story Behind Urban Outfitters\u2019 Controversial Kent State Sweatshirt",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3VZZ3RQaDBMLVk5ajBCX0VVZEF3N0lMeGFxX2FJOTl6T1NGZmRYNjNmLW1LWU5hQndjNDJLbmpDeUthOXlpbEJSanlIZVNpMzZXMURVdjZldzk4Y2lsLTdyTnVUbVowVlM5bHZtYkx5OWZuQ0plRkdZZVFTa1puNVZjNzZBbDYxUWFwYklpcnMxZG1PcXZBempYTU9XOV9ndkFjcg?oc=5",
+    "source": "VICE",
+    "published": "Mon, 28 Dec 2026 15:05:25 GMT",
+    "query": "Urban Outfitters"
+   },
+   {
+    "title": "The Worst Stock Of The Year: Nike",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMHU3RUhMSV9DTVN6SDNKdU1ZNG9MeENmZEtEM2tlLXlkT1BQX1piZEJDbnd1d0RDMTJiT2hqOUxrSENMN0RhY3VIWi1lSS1Uck95OWRZam9PTHdWcDZvTllrNkZndElDaUw1R043M2dvTkRiWjlCLVZ2WERMd2U3Q3BR?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "Mon, 28 Dec 2026 18:03:00 GMT",
+    "query": "Urban Outfitters"
+   },
+   {
+    "title": "Urban Outfitters (NASDAQ:URBN) Stock Jumps 3.1% - What's Next?",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmQwR0xmMUhVSEdIeDg2TVNYSFNHQzNOYURsNnVDanhfclNfSXVjOTZhSDk3TTI3djl3bmxmSjNPXzRwajFVLTBSX0p0S0EzbmVIZ3FhTFNodzZCbHVWWnNoaHRtdFU5TTVkTmpCU25WZlBTS2F4MklMakpVUnNNWmtoLXRYSG8wVm5CMXpaeF9FZ3cxOThnU01KTjl6YXNXRDFVNVpfX0I3ak8yLUl4UlJ5b0E?oc=5",
     "source": "MarketBeat",
-    "published": "2026-11-24T12:00:00Z",
-    "query": "seed"
+    "published": "Mon, 28 Dec 2026 16:56:04 GMT",
+    "query": "Urban Outfitters"
    }
   ],
   "markets": [
    {
-    "title": "S&P 500 closes at a six-week high as the US and China extend their trade truce to July 2027",
-    "link": "https://www.bbntimes.com/financial/s-p-500-rises-0-71-to-7-430-93-on-christmas-eve-as-us-china-truce-opens-the-santa-claus-rally-window",
-    "source": "BBN Times",
-    "published": "2026-12-24T12:00:00Z",
-    "query": "seed"
+    "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+    "source": "Reuters",
+    "published": "Mon, 28 Dec 2026 21:26:38 GMT",
+    "query": "stock market today"
    },
    {
-    "title": "30-year mortgage rate ticks back up to 7.21%",
-    "link": "https://freddiemac.com/pmms",
-    "source": "Freddie Mac",
-    "published": "2026-12-24T12:00:00Z",
-    "query": "seed"
+    "title": "Stock market sinks after U.S. airstrikes against Cuba",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+    "source": "CBS News",
+    "published": "Mon, 28 Dec 2026 21:17:38 GMT",
+    "query": "stock market today"
    },
    {
-    "title": "Core PCE inflation rises to 3.4%, its highest in three years",
-    "link": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
-    "source": "StockAnalysis",
-    "published": "2026-12-23T12:00:00Z",
-    "query": "seed"
+    "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVM2bzJ6azgwN3plck42MDBBV19ienBRdHJJblBjM29LdlpDdkFFWUxGbWRSSzgxdWdKWXVaUUVNVWItcGVMTkVUaXF3WVNMcTQyT2pwb2NLcU1EY3N0eEpLd090SzQ3NllFb1BiaG9LMjVWSFZUTVhCNGtBbjJDSnBBTjlFTlAzcm1NSTZjUDhTU0V3Q0JtVzRoQWZKcWdRTVNqbDBvN1FURUJTZS16MDJIbng3c3hpQjlfWHlkN0ZCc0pMaDJYOWNTd0FVUmFEdFZmZUYybFVRWTJYaUEtbFlnb3VpTEEzTEttSFR0ckxsd1BjZWc?oc=5",
+    "source": "The Motley Fool",
+    "published": "Mon, 28 Dec 2026 21:56:55 GMT",
+    "query": "stock market today"
    },
    {
-    "title": "Lennar profit falls 97% as new orders drop 20%",
-    "link": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
-    "source": "StockAnalysis",
-    "published": "2026-12-16T12:00:00Z",
-    "query": "seed"
+    "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5",
+    "source": "Kiplinger",
+    "published": "Mon, 28 Dec 2026 21:11:20 GMT",
+    "query": "stock market today"
    },
    {
-    "title": "Homebuilder sentiment matches a 15-year low",
-    "link": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/",
-    "source": "CRE Daily",
-    "published": "2026-12-16T12:00:00Z",
-    "query": "seed"
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd29RenY5cHdZVEQyT2xwT2QtR0hpck55TmxyRXhZdUc5bjV5Sy02UFB5OXAtU2p3d0Iyb0o3ZWkzVXZlLUdnXzRPRVUzM1VQS1EteGJfZmU5NWEwV0pvaktMR1U0Q09OUFBhVnFMcDlXcERxcmFFX0M4MVFJUHRCMVBVdk0waDhYSHhYMjI0ZWlWT1U?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Mon, 28 Dec 2026 14:33:31 GMT",
+    "query": "stock market today"
    },
    {
-    "title": "Cost to insure Oracle's debt hits a record above 400 basis points",
-    "link": "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning",
-    "source": "TIKR",
-    "published": "2026-12-11T12:00:00Z",
-    "query": "seed"
+    "title": "Trump says Fed a bigger enemy to US than China, Russia",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
+    "source": "The Hill",
+    "published": "Mon, 28 Dec 2026 17:42:00 GMT",
+    "query": "Federal Reserve rates"
    },
    {
-    "title": "Fed raises rates to 4.00\u20134.25% and signals two more hikes in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "source": "Federal Reserve",
-    "published": "2026-12-09T12:00:00Z",
-    "query": "seed"
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+    "source": "CNBC",
+    "published": "Mon, 28 Dec 2026 02:28:00 GMT",
+    "query": "Federal Reserve rates"
    },
    {
-    "title": "Economy unexpectedly sheds 6,000 jobs in November; unemployment dips to 4.0%",
-    "link": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
-    "source": "StockAnalysis",
-    "published": "2026-12-04T12:00:00Z",
-    "query": "seed"
+    "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Mon, 28 Dec 2026 16:26:24 GMT",
+    "query": "Federal Reserve rates"
    },
    {
-    "title": "Democrats plan a wave of AI and data-center bills for the new Congress",
-    "link": "https://www.cdomagazine.tech/us-federal-news-bureau/democrats-prepare-new-ai-legislation-targeting-model-safety-and-rapid-expansion",
-    "source": "CDO Magazine",
-    "published": "2026-11-06T12:00:00Z",
-    "query": "seed"
+    "title": "President Donald Trump Just Labeled the Federal Reserve as the Country\u2019s \u2018Most Dangerous Enemy.\u2019 But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
+    "source": "The Motley Fool",
+    "published": "Mon, 28 Dec 2026 18:11:41 GMT",
+    "query": "Federal Reserve rates"
+   },
+   {
+    "title": "Trump demands lower rates, says the Fed \u2013 not China or Russia \u2013 is the country\u2019s \u2018most dangerous enemy\u2019",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5",
+    "source": "Deseret News",
+    "published": "Mon, 28 Dec 2026 19:10:38 GMT",
+    "query": "Federal Reserve rates"
+   },
+   {
+    "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+    "source": "Reuters",
+    "published": "Mon, 28 Dec 2026 19:45:46 GMT",
+    "query": "Federal Reserve rates"
+   },
+   {
+    "title": "7 ways to travel for less in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1jZWpmeHotaWdwaWhPby1uZ3JWSmVBSEItZDNMcE1uNmlmc3hsaGlOcElCbFMzWmhiUF9ya0MyZ05Jb01ZNHk0Z0I5TjhUYlhQN3ZKYWUtZUpZeTRmUXg3WFY2NFRTbmNtSWNHOEVHRG9QU3ZnclJCVUNRbi1yTmc4d0cyR1NucE1URVQ1OWRiSHFMYkg2ZU9STUJ0UXFZYmZLUEpoakw?oc=5",
+    "source": "The Detroit News",
+    "published": "Mon, 28 Dec 2026 17:03:00 GMT",
+    "query": "inflation report"
+   },
+   {
+    "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
+    "source": "Newsweek",
+    "published": "Mon, 28 Dec 2026 10:49:00 GMT",
+    "query": "inflation report"
+   },
+   {
+    "title": "Morning Business Report: American businesses expect to raise prices in 2027 as inflation concerns persist",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hazhycVZ5WVJ1OWpmendORDlVQkhTb0Zad3VvcEpIV0Jtdl9KMC00VHRJTXMxQVVXSE1sSzd6VWdDS0xtZ0hDLXFPTVVGYkoxWXNuVGlYZ0hzLUFIVnlqY1k3bkI2UGh0S005QTdKUldGOU1nM3VQZ25QXy1ydw?oc=5",
+    "source": "41NBC News",
+    "published": "Mon, 28 Dec 2026 12:28:16 GMT",
+    "query": "inflation report"
+   },
+   {
+    "title": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
+    "source": "immigration-analytics.com",
+    "published": "Mon, 28 Dec 2026 09:55:48 GMT",
+    "query": "inflation report"
    }
   ]
  },
