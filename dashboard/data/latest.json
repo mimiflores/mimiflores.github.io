@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:14:03+00:00",
+ "updated": "2026-12-29T20:03:53+00:00",
  "macro": [
   {
    "id": "fed_upper",
@@ -69,8 +69,8 @@
    "id": "sp500",
    "series": "SP500",
    "label": "S&P 500",
-   "value": 7430.93,
-   "as_of": "2026-12-24",
+   "value": 7418.97,
+   "as_of": "2026-12-28",
    "source": "https://fred.stlouisfed.org/series/SP500"
   }
  ],
@@ -81,6 +81,13 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTB1bEpXcTJCQ0p4ZHFJeUlZelNqdUZlOWRfMDhQeHZray1mTTZaNS1odHV2YzdFS1JrNmtTVkhhREd2SmFhUDFDRFZTeDVDT08wVnExVnpCTXo5MzRRMVVKWmR0UWZnMmVKb05oRUhkSFdwUDlxaXhQZU1PTWlDTmNDajU1Y0dFQXFLbmRR?oc=5",
     "source": "Yahoo Finance",
     "published": "Tue, 29 Dec 2026 10:33:38 GMT",
+    "query": "retail sales"
+   },
+   {
+    "title": "Manhattan luxury retail sales hit $250M in Q3",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVVCVzM4bl92Z2d1YW5kbXpvNG5FR0dMUnNGM1owYTFXa3FjdUFmTXpwNUg5S1pEbWQxakUxWXc3R3c0ODJHSVFoS0N2amJYMERzSWY3b1FJdUU3V0FsQVo4TTB3N0JUZk1iUHNEY2w5VDdfOXE3Z09LMVhyMDRTWl9pX0dJbVl0Y0ZWamRMYi1tMlg0STRHeDVkS3E2VWVfdGFoNA?oc=5",
+    "source": "The Business Journals",
+    "published": "Tue, 29 Dec 2026 16:14:00 GMT",
     "query": "retail sales"
    },
    {
@@ -98,25 +105,25 @@
     "query": "retail sales"
    },
    {
-    "title": "Holiday Spending Rises As Electronics Sales Surge.",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUmdfbUlheE5PakdpUzNYVWRHR3NQeVdnLS0xYkJwZkkwN3BfU19OcTI1ODhlSkh0ZnRya056T1RfQUVtcDhxSHdpaUJpVDZXcHNpWWdhRjE1MU1YMGgwTGRXQUVJZHJPNFRsVDUwSTJMV2pHYW9aTXM3TVIzOXF2VWUtaGViSnMxZjZZQTlVWVh3T0VHT3V0a1JxVzdGNm0wdkZucWVRb1FoODQ5eWJVdWdjeXQ2eTJZRFJrR1ZFMzhxMzMzNnVESmJRTUk?oc=5",
-    "source": "Insideradio.com",
-    "published": "Tue, 29 Dec 2026 09:30:00 GMT",
-    "query": "retail sales"
-   },
-   {
     "title": "Retailers Expect 18.6% of Holiday Sales to Be Returned, NRF and ReturnPro Report Preview Finds",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3hQc2FNcGVnUGhxWC1hQksxZllrMEQ0T19GWjVFdldhX09ZZndFYmNGVUNYMHVEblFuQlBjNEJMaG5pU1E1OFZlUlFKMnVtMDliMFZSUGk2MXFvT19sRHBmWnJwODdzM0lGcm9BSi11bFp3cURhdGlVQzNVSEZXa2NudXBYekFoU1NqZFpydlMydUg5aDRkTXhfYWZ1bXY2X1FpQkNVQ0pDZjRXT0lCTl83OTVmV3k3amRRY0MxUEVBNkpVdmhjSHJtS2pNNUlqeTlfMnJR?oc=5",
     "source": "Retail TouchPoints",
-    "published": "Tue, 29 Dec 2026 12:01:59 GMT",
+    "published": "Tue, 29 Dec 2026 12:39:24 GMT",
     "query": "retail sales"
    },
    {
-    "title": "ACT Research: Used Class 8 Retail Prices Rise 10% as Sales Fall",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUtnOVA0dnVYV3NBT2RJZ21LNlJDNGhFdzVEOXBJbHZXM0wzSFV6d2tpei1yMURfM1BHc2hSZnc2b20tLUVNU1F5dTF5ZDZUb1V3NXlZX1hzMzNvOTZsM19pS25DRjNlVWIxNWF2cXFiMWMtZVZmcEJ4WVR2M2k0d1JNd2NBS3Fm?oc=5",
-    "source": "Fleet Equipment Magazine",
-    "published": "Tue, 29 Dec 2026 12:35:00 GMT",
+    "title": "THREE International Reports Exceptional Growth, Surpassing Full-Year 2025 Retail Revenue by 171.4%",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTVUTUYyUkgzaFMyNlpkbDNvdXAweVBKaEU1dVRVaFRYTDEydEk1dmZuRTQtRWlHbzdCZ2NGeno1aHRwQXh0Q1VNRTZBLTZkU3h1YnFvX0gxRjRVdjV4VEVTV1FYRm1VWWFCSTBYOE85RXVmNV9IZWZRMVhGZm5YUVg4OEQ2bU1SaHgzZGhlVkdNWkluNEJBTVZDQmR1R0UybG5qY1NpOTlQd0xvREdNUXVKcmFhNnNvd0lNeWtwN1FtUWVvZUx5YXZwUHRwbXRoblI3NXlYVjA1NXJZZ2xPamI4LWVaV28?oc=5",
+    "source": "The Detroit News",
+    "published": "Tue, 29 Dec 2026 17:37:04 GMT",
     "query": "retail sales"
+   },
+   {
+    "title": "BlackBerry, Nokia, Rumble\u2013 How Three Forgotten Stocks Won Back Retail In 2026",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazFYdS1oX0dyRms2QjhId1cxTjI5RG54WThRN2F6Z0JVMG10OThKS1FFWlNGQlVyazJfd0RLNVctYTdMUGxTQXZWN0stbnJMejg0Zm5YX3RqU2pkS3JuaW0yREhVZGlNdDhfcDF1cGhhaHpfQXdoTzBDY0RLaEZab1N1UktvMjE1MTN4SFhHUERqZ0tyek5ycWJiOXd3OUdwcmIzWjdTaw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Tue, 29 Dec 2026 10:01:11 GMT",
+    "query": "retail stocks"
    },
    {
     "title": "A Santa Claus Rally For One Pocket Of Gloomy Market. This Is Why.",
@@ -126,10 +133,10 @@
     "query": "retail stocks"
    },
    {
-    "title": "BlackBerry, Nokia, Rumble\u2013 How Three Forgotten Stocks Won Back Retail In 2026",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazFYdS1oX0dyRms2QjhId1cxTjI5RG54WThRN2F6Z0JVMG10OThKS1FFWlNGQlVyazJfd0RLNVctYTdMUGxTQXZWN0stbnJMejg0Zm5YX3RqU2pkS3JuaW0yREhVZGlNdDhfcDF1cGhhaHpfQXdoTzBDY0RLaEZab1N1UktvMjE1MTN4SFhHUERqZ0tyek5ycWJiOXd3OUdwcmIzWjdTaw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 10:01:11 GMT",
+    "title": "Bass Pro Shops owner makes its tender offer for Sportsman's Warehouse (SPWH)",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXZ4blNTNnJJN3I1MzByOWVmUnNJM0lVQTE5SlVDRnItbGYwZ1Vtb3g5LW1kUFhnakY4MDlVbG9UQnNBZTBod2RqU05vZ0RpamM2b1QyS1ZiZGROczhiT2lPUE4yT3Q5ZHJoWEVWVThUcDA0WjZyYkNkNU05bVR0eHhmMDlnaHk0UHlraHFKOE1KQXI2YWctX0VsQkpFeUhVdE94ZzNMdXM4UQ?oc=5",
+    "source": "Seeking Alpha",
+    "published": "Tue, 29 Dec 2026 18:21:01 GMT",
     "query": "retail stocks"
    },
    {
@@ -140,31 +147,31 @@
     "query": "retail stocks"
    },
    {
-    "title": "Service Properties Trust: A Long Road Ahead For This Hotel And Retail REIT (NASDAQ:SVC)",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTFJoY0hzN2xwLUlPSUhiMDVCU3lsYl8zUjUtSUFJcDZjM0NwMEwxTWxWRGxOTEVnN2VVaXc4OXJISE0yQ0RVWEdlSnJ0V0s5b0NTN3p5LWJ2MnQzZXBrTFB0d1lXdmFPNk8tZDhsX2RqVm10a1pPUFBxVTU0QUZaUGh1RFQ1eTBvc1VDak16c09IMWhtaTJTZTB4aVlHRmx0WnRsdHZBdkhmcjhsZDgwREROWm4?oc=5",
-    "source": "Seeking Alpha",
-    "published": "Tue, 29 Dec 2026 09:55:43 GMT",
+    "title": "Top Retail Stocks To Watch Today - December 29th",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3BnclFaWEU3ZHl6TEJ0Y053UlY4UG9Qd1U5LXZNQ1ZoVHVqRTlreW85dHhidnF0ZmkwenRuVU0xYVM1RURJaFlvVnNtRG9OMFVvOW1tLTEwZWo0SEJoaXdmX0hQMEJ3emEtUUtodjhKTGd3NHpPWU8ycDlRSFJwNHdmQk02ekNDWEd0NnNiYjk2bUFNeFhnLWdLRG5jRG1jZGtyTEJvR0g?oc=5",
+    "source": "MarketBeat",
+    "published": "Tue, 29 Dec 2026 19:17:12 GMT",
     "query": "retail stocks"
    },
    {
-    "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVlTWDdzRzFkeHdiZkVKaVdMM0NYRTJndEFWNFRGVEtSQjgwTjBmRkoxeVEyTjV2RXF1dkZVME5ObHhkc05uTmdTZmRpWkpBYzlqUFhVREtPTG90dHRaS3dYU0NWSlRNU1hENnd3bzdxREFybzlVSmNZSXl1bVdYU3BMMjl3dG1zUHF5NlptYlY4Vnlxa1o5ZFBCS3IzLTEwNXNSSFpsVEdqa05wSWVvRDdMN1VCd3NoekF2eUxNZWZhWGtBMkFsOGs1N2NZX2RpSU85M3BZS2tiemhLRThxTkdFV0tJcld4SDkxXzBLdWw?oc=5",
-    "source": "Stocktwits",
-    "published": "Tue, 29 Dec 2026 12:32:03 GMT",
+    "title": "Tractor Supply Stock Is Having Its Worst Year Since 2000. Buy the Dip?",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmZYbnRRZ195Mk0ySzJWSW95cXJwTFk2Z19iU0RaVTZWU3JNbDNqNHQwQmktNmpKeVBPQjM0WV8wU0l2cnpCYWFSTk5keE51VXgtcm9sUW11eVh6R0w1NlRkcFJCQnN3ejIzVk9CQUhSSUptaDRfY0ZkSDBOUkp4UElfU0drQmhYTXNwd0dPeWdFb3c4cXBGaXBQa0VVZmhMNFFab3pIbWxHbGtrV0hmcTBn?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "Tue, 29 Dec 2026 19:02:00 GMT",
     "query": "retail stocks"
    },
    {
-    "title": "Shopify is up 31.5% in December while other online retail stocks lag",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGZFYldRQkhQYlJieGhPaUNBZW1hWXFDSDhwd3JRbDdBalpGSHVDMUozWWoxb1BnaUVPelNxME8tSEZrSEJoZDJUM3RLREdZeHAtOFRTb2JXRWJLSUkxS0xtUjlaR3pHU0FraXhuU1lQQkllX3QxQXhmU0oxcmVIbnMxaDBDQQ?oc=5",
-    "source": "Opening Bell Daily",
-    "published": "Mon, 28 Dec 2026 11:46:14 GMT",
-    "query": "retail stocks"
+    "title": "28 businesses Huntsville wants to see in 2027\u2014480+ locals respond",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91YzNCeFBQcUY2NVVqOUNJT3JiYkNtMWQ4U2ZHZTZPdEY0Y29JQTN3cjV5Szc0dk9fV2ZINjJGdEVZQ3M5NHN5V053dVhkeG1fT0taaDhJTGlLMFpiM3I5UzhiUDlBcmhnOFVhbnRXaThlb21pUGhJNTZn?oc=5",
+    "source": "Hville Blast",
+    "published": "Tue, 29 Dec 2026 19:37:08 GMT",
+    "query": "Urban Outfitters"
    },
    {
-    "title": "Kodak Charmera: Where to get in stock for $34.99",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa19GbHdJTFctN19FQTJSaXpYcDFWekxGLUxfT0VpMGNSTTExd2tINXlINl8tSVkwRTVidVZhbDBqWmIzNFc0a0ZOUjk0enNtM1RxR2VRSHM2WWx1Y0UyS08zT3FCb3lTMnFqQTBsUUwtOWlNRGdqZXlicFNnaklqMGh0MWR6X2E5?oc=5",
-    "source": "Mashable",
-    "published": "Tue, 29 Dec 2026 00:50:03 GMT",
+    "title": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmRqOGFVdXZlQUdmMUwyMFdTaXVnN1NVaFR2ejdxeWJ1SDJEdXhHa0l5SUhxSEN1N1pzRVdSTDBYemUwYnZRT0dwNkJxS2x0N3AxdC01MXlKYnZ4QkNmQlhicGl2Z0tYUGxMb2Q3NVB6U3ZFa21HcG9tcnhqbFZTdVpZQnk2ek1Xb0pxTVlIWmo0aHl6eGs0RW1RQjctR2N6TnJhY1VHSkhpOG16eGc?oc=5",
+    "source": "The Business Journals",
+    "published": "Tue, 29 Dec 2026 17:54:00 GMT",
     "query": "Urban Outfitters"
    },
    {
@@ -173,63 +180,35 @@
     "source": "VICE",
     "published": "Mon, 28 Dec 2026 15:05:25 GMT",
     "query": "Urban Outfitters"
-   },
-   {
-    "title": "Litter Jewelry Shark Tank Update \u2013 Shark Tank Season 3",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VR05NTlBDYWZVbkUzSWN5N0lrcmhwdXB3VXNvTUZFMV8tZlMyYnc2TFVDLWtBS0dSTkQyZFlWNS1iYktBVEVjU2RFa3EtM3l3VFd4UWMyMzNUeHNFNlpydDUwc2g?oc=5",
-    "source": "Shark Tank Blog",
-    "published": "Tue, 29 Dec 2026 06:00:30 GMT",
-    "query": "Urban Outfitters"
    }
   ],
   "markets": [
    {
-    "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNoY3lMeHdEdE5jRm8wMDhkUDRRM2pxU2YzanRUT2xRbHVtY1hjY3I4T3JVWTZRakxiQVhlQl9ZaVdLWFg5ajg5OU1QbXFVY2JKSnFaRlVpTjMwejR3SGl3TkpaSk13UmdCZ3U1QlQ2UkxBNzlKQ3Q5R3NKQkNXMWp0WVJmUlZOTzk5QzNLZ2dYelc3NXVzZVZBbkg1TWQwWmMycXhEYlVjbVdlSFUyektLZUxJSHM?oc=5",
-    "source": "24/7 Wall St.",
-    "published": "Tue, 29 Dec 2026 14:28:00 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "Mon, 28 Dec 2026 21:10:36 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-    "source": "Reuters",
-    "published": "Tue, 29 Dec 2026 01:46:09 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzN4ZTlMZkVzNWdoUEVoMnY0dlQ0UGNCaEpabjh3V0EwVVhsb1Z2SmFlcHRMWmFHZEVEbFJQTTNXNU9pc1N4ZEtpQU4tVDc0TXNkWkN2anFsclZlbU5lMW9wQ2wxUi13WlBoTk4tZzI2U0xFbVFOODFEUVFETDFjWjBDWVN3ODdEZ09ERzJER3owVDg?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 14:18:57 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5",
-    "source": "Investor's Business Daily",
-    "published": "Tue, 29 Dec 2026 03:52:00 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXNLZ3hyTG9NZnRFZ2xiUzVxTlpHYl9zUHktcHotY2ZLS0ZEQ3F2WWpMb3A2RTYtanBaQTYzSkpCeFBrMVZ5UTl2STJoRkN1UDEzdXY0RWFReXQxWUNiV2ZEZDFZSjFYcXZIT3Q3RktkSXI0TFdyX296TUFvYVNiMW5oRnQ5UWg1a0tSbTBHaDdmZw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 13:07:26 GMT",
-    "query": "stock market today"
+    "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+    "source": "CBS News",
+    "published": "Tue, 29 Dec 2026 19:29:14 GMT",
+    "query": "Federal Reserve rates"
    },
    {
     "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "published": "Mon, 28 Dec 2026 23:40:29 GMT",
+    "query": "Federal Reserve rates"
+   },
+   {
+    "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
+    "source": "Barron's",
+    "published": "Tue, 29 Dec 2026 19:34:00 GMT",
+    "query": "Federal Reserve rates"
+   },
+   {
+    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
+    "source": "Nasdaq",
+    "published": "Tue, 29 Dec 2026 14:05:00 GMT",
     "query": "Federal Reserve rates"
    },
    {
@@ -240,32 +219,32 @@
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOclAzN09aclVDYll3bmtSdTRzUTl3MXdza3d2Mm50T1ZPRUlkaHlDdU8tN1hCU0xQTzI3UE10ZFRub2VYV29NaGxlV0VWa3dxOUQxMU5lVUxRNE5SZERKR25Sd2pkRWFOVU1ZZnc5SkF0cXZYTlk4TXlFclJuYUo3TUZDZkh4MWgtME43RnpaV0RaWlU5QzdhSjZScTVVUUx4UkItRklMZWxKNFJPV19POVZXTy1IQnR3SThodVMzSWhzNl9qMm5nUmcwSk4wNnJIZ1lUc1hIVFEwVHFlMUt2Ni1CU3hyd3hNS05r?oc=5",
-    "source": "The Motley Fool",
-    "published": "Tue, 29 Dec 2026 13:45:02 GMT",
+    "title": "Federal Reserve raises interest rates, citing persistent inflation",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+    "source": "Mahomet Daily",
+    "published": "Tue, 29 Dec 2026 17:46:39 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Trump says Fed a bigger enemy to US than China, Russia",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
-    "source": "The Hill",
-    "published": "Mon, 28 Dec 2026 17:42:00 GMT",
-    "query": "Federal Reserve rates"
+    "title": "The rising cost of being poor in Iran: What the latest inflation figures reveal",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91WWF4SmlPcUNGYWF5NVl0RkpFaFpERUJrVjZJbkxqV3JYRDRlWTlEWnBIdk9XMmtqbjNDaHo4N1ZTZzhwYmFWbk5XUXdvbTBISkE?oc=5",
+    "source": "Iran International",
+    "published": "Tue, 29 Dec 2026 18:21:38 GMT",
+    "query": "inflation report"
    },
    {
-    "title": "Local Expert Explains Increased Interest Rate From Federal Reserve",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjd1VGZWRDVKT1VfWHpOT1V6dmg0eGxJa2RGVWZUWlFneVJXNVRTVnpjY09GaG4ta1B1VGlncm9DQzYwc28tejZsNUVGVkVMdkJ1YXdjc3dlZXZzNjg1b3J5Uy1OR2ZiTnhkQ0FSZW5aamM3YzdnV2QxaUJWQ3dMNmpfbTlwMlBFTmNELUtTYmZOS2NVUDgxbWEwNTM2ZHVoQkZCcVBTTmNBcmM5QWRqMEdIRQ?oc=5",
-    "source": "Raccoon Valley Radio",
-    "published": "Tue, 29 Dec 2026 11:35:54 GMT",
-    "query": "Federal Reserve rates"
+    "title": "Trump Blames Democrats for Iran Deal Delay, Cites 301% Inflation",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVFpQ21fcnNHZmFRZVVDTENKSGI5QnhsUjg2Nko5cUQ1WU1oNDlXRm9zX0k1aE5hSmtYc0pSalFDZm9ES1NLT2E0VG1yRDV3bFd2RUN2NWxETDhPTGduOHZ5Z0J5T2FrbUNVdjdjUzAxa0NYWkljZFVRYjg0SDJmc25DREl6bmJib1ZqN3FnYURGaG96clFtSDZZdlBJd05sT2RlcElBTFRRWmFBYzNpbnpEbHRpOEk?oc=5",
+    "source": "ClashReport",
+    "published": "Tue, 29 Dec 2026 16:40:00 GMT",
+    "query": "inflation report"
    },
    {
-    "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
-    "source": "Reuters",
-    "published": "Tue, 29 Dec 2026 11:26:21 GMT",
-    "query": "Federal Reserve rates"
+    "title": "Seven Basic Money Questions, and Just 4% of Americans Got Every One Right. Adults 55 and Older Led on Inflation",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQmZKdkd6aGtFVzBiQ1FTMGo5dDdwbHNvZVA2eGgxcU5EZVhCQVUwYlhfY0xrS0s5a2ZobldYNWt1T3dHbDBueEVWM2piV3pmcTZEZV96SEc2MnlMdzdnaGxabmdjUUxodndaeTQ5SlZjMnYycGRNT0NTVTRDMmVXSW1MRDlvX09nVkhBZGtBcVRVSDg5NU1KVEZBcXVoY3RsYXJuQzR0UFBNM05yX2doZHp2WVJabzRZb2Z3LVZyN2RibHJJSUFZSWZzbmI1QTdDOUFlZnQzcmE3ZV9qVFRYUlZ0RVZ2alVqRDQ0YkFiNWk?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "Tue, 29 Dec 2026 16:47:00 GMT",
+    "query": "inflation report"
    },
    {
     "title": "Sunday fire at Maple Glen | Special report: Inflation is outpacing wages in Marysville | Two major criminal cases make the top 10 stories of 2026",
@@ -282,13 +261,36 @@
     "query": "inflation report"
    },
    {
-    "title": "Asia\u2019s medical costs outpace inflation for sixth straight year, report says",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGgxMk5XU19mSl9QVWc0d1NYUjZpdkNobEhtYjd4RE1qOXZxa0s4TlpwUmt3UE5qWUtfRUFuSUhsZWVxM3cxSm51TWxmSFJpOEZ4ZmFlblI4dTctTG42Sk9DTnZBUEtCRnhGZS0zcHFWSFBMSV9hTm5PdUhZTnA0UnktUjRsRGtLLWItNjhnYi00NWZHczJYWTNaclV5SU1tcGtSNWFVUUpickR2Q0YyNUZfcWFNQmFfcGY3cFRIX3ZsQQ?oc=5",
-    "source": "Healthcare Asia Magazine",
-    "published": "Mon, 28 Dec 2026 22:00:00 GMT",
+    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Tue, 29 Dec 2026 11:00:00 GMT",
     "query": "inflation report"
+   },
+   {
+    "title": "Oracle (ORCL), Why Is The Stock Getting Attention Now?",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFRSc3hGWUZEb3BpNjYweHZSWG5EanRXLXVjOUp5Rlc4WGR0TllVUTJUVjhjUUdERlpjNmlxTzJTaDNjczlWQ0RfSjJQLVpsTXY1QXR1dWcta2xoSks2WGs5QXhtUVc4WGo5aEQ4QVA3NVg1U1NpZnp0Vml0T1QzWGg5YU1CWjFMMmhwcWZJeEVmb2NINF8tOElB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Tue, 29 Dec 2026 12:07:35 GMT",
+    "query": "Oracle stock"
+   },
+   {
+    "title": "Oracle Stock Is Falling Tuesday: What's Going On?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFcxRnM3WTlXSzM0a2NzLUNhLUNZYnplX3dyR2hKbU93NjZVUWhVOUJybWlzOU8wLXFfeWh0SVFMM2ttSEhDUUxINTAzS0hvUnJqQkV4Z0pzOXJ4Qm1vUDl1V2tUenl2bV95RnhtZmNIR1RJYTVZVzlmcURvckEteHJYdk44cEpNVnBwckpfcU8zZ3F6Tk5paWZBX3lHVTFKUFBHR2NxY1d1VWs?oc=5",
+    "source": "Benzinga",
+    "published": "Tue, 29 Dec 2026 18:29:15 GMT",
+    "query": "Oracle stock"
+   },
+   {
+    "title": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150?",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1M5Zk9pTmtlR0RTYUlQNFZidTVIZGwxREZqam5IUXpzRUwydDN4X1V2dWlVZjBFWUlqLUl3cmVuMmluQlFNc2VhZTJzcEN3SFpkOWlRRzNENGNKa2dQSjNfY2djM0J3R0R1eWFFanJlckRIZVIwcjBLNG94RDNjbU9teVVTNWlJZzhXYlEtWjdHRFRWQkU0blhZS0ZRck9ia3owVUZraWctYnZhRkRFTWk2Z0trN1pMNExGSTlvMEVBVlhIWExsaWFOVGlocmVha0F4LXhsLXBkbjEzUlVCWFhua0JjYlFBbnJMTUxLdzRrSXJRVTc0dmxNdmpGdmE1?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "Tue, 29 Dec 2026 17:55:00 GMT",
+    "query": "Oracle stock"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "news 'stock market today': HTTP Error 429: Too Many Requests"
+ ]
 }
