@@ -10,7 +10,12 @@
    "claims": "The market punished a record quarter: sales, earnings and margins all grew|Nuuly is a fast-growing subscription business hiding inside a mall retailer|Free People is the growth engine, in stores and wholesale|Cheap: a low earnings multiple, in line with slower-growing peers",
    "watch": "Holiday sales update (historically early January)|Store traffic, which turned negative in the fall|Anthropologie markdowns and fuel surcharges hitting margins|Q4 earnings, expected around Feb 24",
    "risk": "Store traffic, fuel surcharges, Anthropologie markdowns",
-   "catalyst": "Holiday sales update (historically early Jan); Q4 earnings around Feb 24"
+   "catalyst": "Holiday sales update (historically early Jan); Q4 earnings around Feb 24",
+   "jpm_rating": "Overweight",
+   "jpm_target": "$106",
+   "jpm_date": "2026-11-25",
+   "jpm_note": "Cut target from $111 after Q3 but kept Overweight",
+   "jpm_vs_me": "Agrees with me"
   },
   {
    "ticker": "JNJ",
@@ -21,7 +26,12 @@
    "claims": "Growth is speeding up, with a deep drug pipeline and a raised outlook through 2032|Defensive: healthcare tends to hold up when the market gets rough|Raises its dividend every year and throws off lots of free cash|The market hasn't rewarded the higher targets yet, which leaves room to run",
    "watch": "Q4 earnings in January|LIBREXIA AF trial results in the first quarter|Drug-pricing policy from the new Congress|Dilution from its recent biotech deals",
    "risk": "Already a strong year; recent deals weigh on 2027 earnings; drug-pricing policy",
-   "catalyst": "Q4 earnings (January); LIBREXIA AF results (Q1 2027)"
+   "catalyst": "Q4 earnings (January); LIBREXIA AF results (Q1 2027)",
+   "jpm_rating": "Neutral",
+   "jpm_target": "$305",
+   "jpm_date": "2026-12-09",
+   "jpm_note": "Raised target from $300 after the strategy day; rating stays Neutral",
+   "jpm_vs_me": "Neutral"
   },
   {
    "ticker": "DIS",
@@ -32,7 +42,12 @@
    "claims": "Streaming has turned into a real profit engine, and profits are surging|ESPN leads sports streaming, with strong NFL and college football ratings and its first-ever Super Bowl in February|Disney's IP works across movies, streaming, parks and merchandise|Management expects double-digit earnings growth next year",
    "watch": "Fiscal Q1 earnings in early February, the first without separate streaming profit numbers|The Super Bowl on ESPN and Disney+ in February|Consumer spending trends at the parks|Content spending versus subscriber growth",
    "risk": "Stock already at its 2026 high after a big run; parks depend on consumer spending; heavy content spending",
-   "catalyst": "Fiscal Q1 earnings (early February); ESPN's first Super Bowl (February)"
+   "catalyst": "Fiscal Q1 earnings (early February); ESPN's first Super Bowl (February)",
+   "jpm_rating": "Overweight",
+   "jpm_target": "$140",
+   "jpm_date": "2026-11-18",
+   "jpm_note": "Raised target from $137 after fiscal Q4 beat",
+   "jpm_vs_me": "Agrees with me"
   },
   {
    "ticker": "ORCL",
@@ -43,7 +58,12 @@
    "claims": "Funding its AI data-center buildout with debt, stock and customer prepayments|Credit markets are nervous: the cost to insure its debt hit a record|Free cash flow expected to stay negative until fiscal 2028|AI regulation and financing scrutiny could hit the heaviest borrowers first",
    "watch": "Credit default swap spreads (rising = good for the short)|Any credit rating downgrade|Next earnings, around March|AI sentiment rallies, which have pushed the stock up fast before",
    "risk": "Already down sharply in 2026; AI sentiment rebound; jumped about 24% in five days after its last earnings",
-   "catalyst": "Next earnings (fiscal Q3, around March); any credit rating action"
+   "catalyst": "Next earnings (fiscal Q3, around March); any credit rating action",
+   "jpm_rating": "Overweight",
+   "jpm_target": "$200",
+   "jpm_date": "2026-11-23",
+   "jpm_note": "Reiterated Buy/Overweight at $200; no change seen after the Dec 14 earnings",
+   "jpm_vs_me": "Disagrees with me"
   },
   {
    "ticker": "LEN",
@@ -54,7 +74,12 @@
    "claims": "Profits collapsed and orders fell sharply last quarter|Buyer incentives are eating margins, and management guided them lower|Mortgage rates are stuck above 7% while the Fed keeps hiking|Builder confidence is near a 15-year low",
    "watch": "Weekly mortgage rates (Freddie Mac, Thursdays)|Monthly housing starts and builder sentiment|Fed decision Jan 27 — a pause or cut would hurt the short|Q1 earnings, around March",
    "risk": "Bad news may be priced in; rates fall if the economy weakens; buybacks",
-   "catalyst": "Q1 earnings (around March); monthly housing starts and builder sentiment"
+   "catalyst": "Q1 earnings (around March); monthly housing starts and builder sentiment",
+   "jpm_rating": "Underweight",
+   "jpm_target": "$77",
+   "jpm_date": "2026-06-16",
+   "jpm_note": "Last JPM action found was a June target cut; the covering analyst has since moved firms, so check for an update",
+   "jpm_vs_me": "Agrees with me"
   },
   {
    "ticker": "AFRM",
@@ -65,7 +90,12 @@
    "claims": "The rally ignores rising delinquencies and loan-loss provisions|Higher rates raise its funding costs|Real wages are falling, which squeezes the borrowers it lends to|Valuation leaves little room for a credit miss",
    "watch": "Delinquency rate in the February earnings report (around Feb 4)|December retail sales (Jan 15) for holiday volume|Fed hikes and funding spreads|Partner news (Amazon, Shopify) that can spark rallies",
    "risk": "Volume still growing 30%+; management says credit is not weakening; bank charter approval",
-   "catalyst": "Fiscal Q2 earnings (around Feb 4)"
+   "catalyst": "Fiscal Q2 earnings (around Feb 4)",
+   "jpm_rating": "Overweight",
+   "jpm_target": "$95",
+   "jpm_date": "2026-11-06",
+   "jpm_note": "Cut target from $105 after fiscal Q1 but kept Overweight",
+   "jpm_vs_me": "Disagrees with me"
   }
  ]
 }

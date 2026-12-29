@@ -192,6 +192,14 @@ Promise.all([
     card.appendChild(el("h3", null, "my claims")); card.appendChild(list(r.claims));
     card.appendChild(el("h3", null, "what to watch")); card.appendChild(list(r.watch));
     card.appendChild(el("h3", null, "main risk")); card.appendChild(el("p", null, r.risk));
+    card.appendChild(el("h3", null, "j.p. morgan's view"));
+    const jp = el("p");
+    jp.appendChild(el("b", null, r.jpm_rating || "—"));
+    jp.appendChild(document.createTextNode((r.jpm_target ? " · " + r.jpm_target + " target" : "") + (r.jpm_date ? " (" + r.jpm_date + ")" : "")));
+    const cls = r.jpm_vs_me === "Agrees with me" ? "good" : (r.jpm_vs_me === "Disagrees with me" ? "bad" : "co");
+    jp.appendChild(el("span", "chg " + cls, r.jpm_vs_me || ""));
+    card.appendChild(jp);
+    if (r.jpm_note) card.appendChild(el("p", "co", r.jpm_note));
     box.appendChild(card);
   });
 }).catch(() => { document.getElementById("track").appendChild(el("p", "co", "Tracker data not found yet.")); });
