@@ -15,7 +15,8 @@
    "jpm_target": "$106",
    "jpm_date": "2026-11-25",
    "jpm_note": "Cut target from $111 after Q3 but kept Overweight",
-   "jpm_vs_me": "Agrees with me"
+   "jpm_vs_me": "Agrees with me",
+   "jpm_reply": ""
   },
   {
    "ticker": "JNJ",
@@ -31,7 +32,8 @@
    "jpm_target": "$305",
    "jpm_date": "2026-12-09",
    "jpm_note": "Raised target from $300 after the strategy day; rating stays Neutral",
-   "jpm_vs_me": "Neutral"
+   "jpm_vs_me": "Neutral",
+   "jpm_reply": "J.P. Morgan is Neutral mostly because of valuation after a strong year and dilution from recent deals. I'm more positive because in a rough first half, investors pay up for steady, defensive growers, and J&J just raised its long-term growth outlook without the stock getting credit for it yet."
   },
   {
    "ticker": "DIS",
@@ -47,7 +49,8 @@
    "jpm_target": "$140",
    "jpm_date": "2026-11-18",
    "jpm_note": "Raised target from $137 after fiscal Q4 beat",
-   "jpm_vs_me": "Agrees with me"
+   "jpm_vs_me": "Agrees with me",
+   "jpm_reply": ""
   },
   {
    "ticker": "ORCL",
@@ -63,7 +66,8 @@
    "jpm_target": "$200",
    "jpm_date": "2026-11-23",
    "jpm_note": "Reiterated Buy/Overweight at $200; no change seen after the Dec 14 earnings",
-   "jpm_vs_me": "Disagrees with me"
+   "jpm_vs_me": "Disagrees with me",
+   "jpm_reply": "J.P. Morgan's case is the growth: cloud demand and the backlog are booming, so they expect the stock to re-rate. My disagreement is about how Oracle pays for it, not the demand. It's funding the buildout with debt, free cash flow stays negative for a while, and bondholders are already paying record prices to insure its debt even while equity analysts stay bullish. If rates stay high or AI regulation slows spending, shareholders feel it first because they get paid last."
   },
   {
    "ticker": "LEN",
@@ -79,7 +83,8 @@
    "jpm_target": "$77",
    "jpm_date": "2026-06-16",
    "jpm_note": "Last JPM action found was a June target cut; the covering analyst has since moved firms, so check for an update",
-   "jpm_vs_me": "Agrees with me"
+   "jpm_vs_me": "Agrees with me",
+   "jpm_reply": ""
   },
   {
    "ticker": "AFRM",
@@ -95,7 +100,8 @@
    "jpm_target": "$95",
    "jpm_date": "2026-11-06",
    "jpm_note": "Cut target from $105 after fiscal Q1 but kept Overweight",
-   "jpm_vs_me": "Disagrees with me"
+   "jpm_vs_me": "Disagrees with me",
+   "jpm_reply": "J.P. Morgan likes Affirm's growth and trusts its credit management, and I agree the volume is strong. But the stock just rallied hard while delinquencies and loss provisions are creeping up. Its borrowers are the consumers getting squeezed by higher prices, and a Fed that keeps hiking raises its funding costs. J.P. Morgan itself trimmed its target last quarter, so even the bull case is cooling. The February report on credit quality is where I think the optimism gets tested."
   }
  ]
 }

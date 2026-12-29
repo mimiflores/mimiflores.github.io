@@ -200,6 +200,10 @@ Promise.all([
     jp.appendChild(el("span", "chg " + cls, r.jpm_vs_me || ""));
     card.appendChild(jp);
     if (r.jpm_note) card.appendChild(el("p", "co", r.jpm_note));
+    if (r.jpm_reply) {
+      card.appendChild(el("h3", null, r.jpm_vs_me === "Neutral" ? "why i'm more positive" : "why i disagree"));
+      card.appendChild(el("p", null, r.jpm_reply));
+    }
     box.appendChild(card);
   });
 }).catch(() => { document.getElementById("track").appendChild(el("p", "co", "Tracker data not found yet.")); });
