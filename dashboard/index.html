@@ -38,6 +38,9 @@
   .pos h3 { font-family: var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin:6px 0 0; font-weight:500; }
   .pos ul { margin:0; padding-left:1.1em; line-height:1.5; }
   .pos p { margin:0; line-height:1.5; }
+  .view ul { margin:0; padding-left:1.1em; line-height:1.6; }
+  .view li + li { margin-top:6px; }
+  .view b { font-weight:700; }
 </style>
 </head>
 <body>
@@ -54,6 +57,18 @@
   <p class="kicker">markets · updated every weekday</p>
   <h1 class="title">market dashboard</h1>
   <p class="lede" id="updated">Loading…</p>
+
+  <h2>my market view</h2>
+  <div class="card view">
+    <ul>
+      <li><b>Inflation is sticky.</b> It's still well above the Fed's 2% goal, and the core measures are firming, not cooling.</li>
+      <li><b>The Fed keeps hiking.</b> It raised rates twice in 2026 and is signaling more, so borrowing costs and mortgage rates stay high.</li>
+      <li><b>A rough first half of 2027.</b> AI policy is uncertain with the new Congress, and the story is shifting from building AI to paying for it, with heavy AI borrowing and nervous credit markets.</li>
+      <li><b>The consumer is careful.</b> People are still spending, but unevenly: higher-income households carry it while everyone else trades down.</li>
+      <li><b>How I'm positioned.</b> Long resilient businesses with real cash flow and pricing power; short the companies most exposed to high rates and AI debt.</li>
+      <li><b>What would change my mind.</b> AI revenue catching up to spending, the Fed signaling it's done hiking, or inflation cooling faster than expected.</li>
+    </ul>
+  </div>
 
   <h2>numbers to always know</h2>
   <div class="grid" id="cards"></div>
