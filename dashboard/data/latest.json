@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:03:53+00:00",
+ "updated": "2026-12-30T12:47:40+00:00",
  "macro": [
   {
    "id": "fed_upper",
@@ -46,7 +46,7 @@
    "series": "DGS10",
    "label": "10-year Treasury yield",
    "value": 5.04,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "source": "https://fred.stlouisfed.org/series/DGS10"
   },
   {
@@ -54,7 +54,7 @@
    "series": "DGS2",
    "label": "2-year Treasury yield",
    "value": 4.85,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "source": "https://fred.stlouisfed.org/series/DGS2"
   },
   {
@@ -69,60 +69,39 @@
    "id": "sp500",
    "series": "SP500",
    "label": "S&P 500",
-   "value": 7418.97,
-   "as_of": "2026-12-28",
+   "value": 7393.4,
+   "as_of": "2026-12-29",
    "source": "https://fred.stlouisfed.org/series/SP500"
   }
  ],
  "headlines": {
   "retail": [
    {
-    "title": "Norway's retail sales rise 1.5%",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTB1bEpXcTJCQ0p4ZHFJeUlZelNqdUZlOWRfMDhQeHZray1mTTZaNS1odHV2YzdFS1JrNmtTVkhhREd2SmFhUDFDRFZTeDVDT08wVnExVnpCTXo5MzRRMVVKWmR0UWZnMmVKb05oRUhkSFdwUDlxaXhQZU1PTWlDTmNDajU1Y0dFQXFLbmRR?oc=5",
+    "title": "What to expect from retail stocks in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFNOQWpfTXJsQTB6eEM0bHoycXNEWDRmbUVVZWxGRlFjSDV3ZDY5dzNSTVZUVWRzTnMxMmozN21xaXJGd3RTYkp3MTlMbnJ3cWRVbXhETjBvRTNKby1XaUl6ZGlHZWpUOERTbzc3UGptVnB4a3Q2Tk5RVzZaajFTNDVoRQ?oc=5",
+    "source": "Invezz",
+    "published": "Wed, 30 Dec 2026 05:51:00 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Year-end momentum check: These 10 financial stocks have the highest RSI (XLF)",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazFESGVkRnlwQmdnSVdPTU5jMk1aNW1FUGV2cGRlRXk5NVc3d1dpZWZES3dicndwMUktUHE5VThkN2xONXBmM1BTSHJPUXdlVVFKV2hMcUlCLTg0UURsMHFzQ05KSGYyckk5aGgwQjVFMGhQSDF1dFNIWk9SQ0o3ajZZN2d6elBUQ29Zb3B3a0Z4V3ZfU0V3TG5sdUdldXpQa1A2ZVpSM0F2bnhC?oc=5",
+    "source": "Seeking Alpha",
+    "published": "Wed, 30 Dec 2026 11:30:41 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Court Stops CFTC From Unleashing Single-Stock Perps on Retail Investors, Adopting Arguments in Better Markets\u2019 Brief",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRHAtWXN1MURGclMtS2NmdXFMODlyRS1jdG5nd204NVhpRnhZbkJiRkVKZDJYY2U5S19CWmlGTUUxSllqQnlxZ0cwVmw0ZExMMmpYM2x5VEQ5eUNNUGwzOUNJSEVGS1NBUXNkTW5uYzJncnFFZUh5Rm1uVXJDazFSX28xbUI1NElnUzZlYXJBVXpDc3NyT2xKbVJwenE1ZGFfRkhpZzJ1bXBzbXF2UWt4bXVZUFZJS1A4WFBQa3htRTd6RXZ3NU9ZUFFIeElIV05HMW00aDFxVWRNYkVXa2s5RUhzc2U?oc=5",
+    "source": "Better Markets",
+    "published": "Tue, 29 Dec 2026 21:05:44 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "Five Below vs. Ross Stores: Which Discount Stock is a Better Bet?",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGE0Njg2LVF1WWd6R01GRGJmcmMwR0xQZzl1enh4dDYxc2pVWk1LMW5JSTIwVlMyTnJnbnNCOXRuM2Fva1NRTjBHV2dncUdmSUROdkVNbDJlanZ5Uy1SUlc1eXBfcHdXWVRSN0FPanVXeWt5cWt4LXd0N2w2cXF3eElDTXd5X3RoV2hVX3ZweVFxVmdm?oc=5",
     "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 10:33:38 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "Manhattan luxury retail sales hit $250M in Q3",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVVCVzM4bl92Z2d1YW5kbXpvNG5FR0dMUnNGM1owYTFXa3FjdUFmTXpwNUg5S1pEbWQxakUxWXc3R3c0ODJHSVFoS0N2amJYMERzSWY3b1FJdUU3V0FsQVo4TTB3N0JUZk1iUHNEY2w5VDdfOXE3Z09LMVhyMDRTWl9pX0dJbVl0Y0ZWamRMYi1tMlg0STRHeDVkS3E2VWVfdGFoNA?oc=5",
-    "source": "The Business Journals",
-    "published": "Tue, 29 Dec 2026 16:14:00 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "Used Class 8 Retail Prices Rise 10% as Sales Fall",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjdpTC00RXJrSU1HdHV2WVBoYm03S3VZbW95a0JaeDIyVkFYR1VDQmVlbHlOUWE1eGhRZUwtVDNvSDViXzFFX1J0dzJuVmxMQWRqbE1wZEhzMEJGWU10VEpJUVZZcUY3a0RxQW90TEVQUF9VNlYyczhmLWo3eFFRS0tXa1BfT21O?oc=5",
-    "source": "AftermarketNews",
-    "published": "Tue, 29 Dec 2026 14:37:42 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "Downtown stores in Steamboat Springs report strong sales during run up to Christmas Day",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0dCU1ZNZG02c1hRUGdOLUdNTGVBVGJ1RDJkZWpaQXVEYkZITGJmOUpHS2xDSUc1RndEcUlwbWFuNnl3TTF2UHRrand1dUhqTWx6NXJhMk1lcDA1OGpsNGhLUVRBbmMwQkkwaGppNTZIVnpXeTNGQjZ2d1VKcVRGcmx0UVVaUFJETTJSRU9Ja3h4NGl2T2lvVTRoTkt1R3VWVEJiRlpHMm9BOExpZmpROFdLMUNuUUQ4YUZJSFVaWDkyZw?oc=5",
-    "source": "SteamboatToday.com",
-    "published": "Tue, 29 Dec 2026 12:19:00 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "Retailers Expect 18.6% of Holiday Sales to Be Returned, NRF and ReturnPro Report Preview Finds",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3hQc2FNcGVnUGhxWC1hQksxZllrMEQ0T19GWjVFdldhX09ZZndFYmNGVUNYMHVEblFuQlBjNEJMaG5pU1E1OFZlUlFKMnVtMDliMFZSUGk2MXFvT19sRHBmWnJwODdzM0lGcm9BSi11bFp3cURhdGlVQzNVSEZXa2NudXBYekFoU1NqZFpydlMydUg5aDRkTXhfYWZ1bXY2X1FpQkNVQ0pDZjRXT0lCTl83OTVmV3k3amRRY0MxUEVBNkpVdmhjSHJtS2pNNUlqeTlfMnJR?oc=5",
-    "source": "Retail TouchPoints",
-    "published": "Tue, 29 Dec 2026 12:39:24 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "THREE International Reports Exceptional Growth, Surpassing Full-Year 2025 Retail Revenue by 171.4%",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTVUTUYyUkgzaFMyNlpkbDNvdXAweVBKaEU1dVRVaFRYTDEydEk1dmZuRTQtRWlHbzdCZ2NGeno1aHRwQXh0Q1VNRTZBLTZkU3h1YnFvX0gxRjRVdjV4VEVTV1FYRm1VWWFCSTBYOE85RXVmNV9IZWZRMVhGZm5YUVg4OEQ2bU1SaHgzZGhlVkdNWkluNEJBTVZDQmR1R0UybG5qY1NpOTlQd0xvREdNUXVKcmFhNnNvd0lNeWtwN1FtUWVvZUx5YXZwUHRwbXRoblI3NXlYVjA1NXJZZ2xPamI4LWVaV28?oc=5",
-    "source": "The Detroit News",
-    "published": "Tue, 29 Dec 2026 17:37:04 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "BlackBerry, Nokia, Rumble\u2013 How Three Forgotten Stocks Won Back Retail In 2026",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazFYdS1oX0dyRms2QjhId1cxTjI5RG54WThRN2F6Z0JVMG10OThKS1FFWlNGQlVyazJfd0RLNVctYTdMUGxTQXZWN0stbnJMejg0Zm5YX3RqU2pkS3JuaW0yREhVZGlNdDhfcDF1cGhhaHpfQXdoTzBDY0RLaEZab1N1UktvMjE1MTN4SFhHUERqZ0tyek5ycWJiOXd3OUdwcmIzWjdTaw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 10:01:11 GMT",
+    "published": "Wed, 30 Dec 2026 11:19:00 GMT",
     "query": "retail stocks"
    },
    {
@@ -133,13 +112,6 @@
     "query": "retail stocks"
    },
    {
-    "title": "Bass Pro Shops owner makes its tender offer for Sportsman's Warehouse (SPWH)",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXZ4blNTNnJJN3I1MzByOWVmUnNJM0lVQTE5SlVDRnItbGYwZ1Vtb3g5LW1kUFhnakY4MDlVbG9UQnNBZTBod2RqU05vZ0RpamM2b1QyS1ZiZGROczhiT2lPUE4yT3Q5ZHJoWEVWVThUcDA0WjZyYkNkNU05bVR0eHhmMDlnaHk0UHlraHFKOE1KQXI2YWctX0VsQkpFeUhVdE94ZzNMdXM4UQ?oc=5",
-    "source": "Seeking Alpha",
-    "published": "Tue, 29 Dec 2026 18:21:01 GMT",
-    "query": "retail stocks"
-   },
-   {
     "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
     "source": "Barron's",
@@ -147,18 +119,39 @@
     "query": "retail stocks"
    },
    {
-    "title": "Top Retail Stocks To Watch Today - December 29th",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3BnclFaWEU3ZHl6TEJ0Y053UlY4UG9Qd1U5LXZNQ1ZoVHVqRTlreW85dHhidnF0ZmkwenRuVU0xYVM1RURJaFlvVnNtRG9OMFVvOW1tLTEwZWo0SEJoaXdmX0hQMEJ3emEtUUtodjhKTGd3NHpPWU8ycDlRSFJwNHdmQk02ekNDWEd0NnNiYjk2bUFNeFhnLWdLRG5jRG1jZGtyTEJvR0g?oc=5",
-    "source": "MarketBeat",
-    "published": "Tue, 29 Dec 2026 19:17:12 GMT",
-    "query": "retail stocks"
+    "title": "How Urban Outfitters is transforming its beauty floor",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUJrUUVWcE44UFdVd0VWUlJUbnFJYmlHdGsyN003RFZaTGdUaG5RblZkVGtPenptWndUZTFkaXk3eEtMVThUQThIM1ZqS2I5bWtCVm83LVFzTC1heW9RSk12ZHRYWWhiVkt5NVQyeWdYRTVyckJiZHYxNmozN3JGcnNjM2FaUjJuTFdF?oc=5",
+    "source": "www.glossy.co",
+    "published": "Wed, 30 Dec 2026 08:30:31 GMT",
+    "query": "Urban Outfitters"
    },
    {
-    "title": "Tractor Supply Stock Is Having Its Worst Year Since 2000. Buy the Dip?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmZYbnRRZ195Mk0ySzJWSW95cXJwTFk2Z19iU0RaVTZWU3JNbDNqNHQwQmktNmpKeVBPQjM0WV8wU0l2cnpCYWFSTk5keE51VXgtcm9sUW11eVh6R0w1NlRkcFJCQnN3ejIzVk9CQUhSSUptaDRfY0ZkSDBOUkp4UElfU0drQmhYTXNwd0dPeWdFb3c4cXBGaXBQa0VVZmhMNFFab3pIbWxHbGtrV0hmcTBn?oc=5",
-    "source": "24/7 Wall St.",
-    "published": "Tue, 29 Dec 2026 19:02:00 GMT",
-    "query": "retail stocks"
+    "title": "Kodak Charmera: Where to get in stock for $34.99",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa19GbHdJTFctN19FQTJSaXpYcDFWekxGLUxfT0VpMGNSTTExd2tINXlINl8tSVkwRTVidVZhbDBqWmIzNFc0a0ZOUjk0enNtM1RxR2VRSHM2WWx1Y0UyS08zT3FCb3lTMnFqQTBsUUwtOWlNRGdqZXlicFNnaklqMGh0MWR6X2E5?oc=5",
+    "source": "Mashable",
+    "published": "Wed, 30 Dec 2026 08:20:00 GMT",
+    "query": "Urban Outfitters"
+   },
+   {
+    "title": "San Antonio shoppers have some big requests for La Cantera",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzNNTG1KWnZMOUdtclo2aWRCYm1mYXF1bmN1NllxNHFzXzhCRDhhZlF6LVRVR0pVQXd2OGkzWEI2U2hUQXlEVkx2U1RHYlY4RERGUFJtVmZmYjFHT0IxSzI1eEZQekJsRFNnQTdsTjcwUkRqS3lHdW5sVC1tLTFzSzlmS1NOWjVfR3BBbmVDX0Y?oc=5",
+    "source": "MySA",
+    "published": "Wed, 30 Dec 2026 11:14:54 GMT",
+    "query": "Urban Outfitters"
+   },
+   {
+    "title": "The Story Behind Urban Outfitters\u2019 Controversial Kent State Sweatshirt",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3VZZ3RQaDBMLVk5ajBCX0VVZEF3N0lMeGFxX2FJOTl6T1NGZmRYNjNmLW1LWU5hQndjNDJLbmpDeUthOXlpbEJSanlIZVNpMzZXMURVdjZldzk4Y2lsLTdyTnVUbVowVlM5bHZtYkx5OWZuQ0plRkdZZVFTa1puNVZjNzZBbDYxUWFwYklpcnMxZG1PcXZBempYTU9XOV9ndkFjcg?oc=5",
+    "source": "VICE",
+    "published": "Mon, 28 Dec 2026 15:05:25 GMT",
+    "query": "Urban Outfitters"
+   },
+   {
+    "title": "Fashion this week: 3 trends and 6 sales to shop now",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTdCeUNqUWl1ZkdDNHRQaFdNSDNKLTJ0aDVXaGlpZzhqOEdtX1Z1MVR4bWJHeXY1aWFMZEtmdTZleWU0bmxmQzhHTERyYjRvTWFlMmV4OHFrZEl3X2lvdHlhMWx3VHhJQ3hweWE2ZVJJWFJBM1h0NURrX2x3NkFYNlUtRFRCbVJkdFpkaGM0VmhLd0s30gGUAUFVX3lxTFB5N0J5Q2pRaXVmR0M0dFBoV01IM0otMnRoNVdoaWlnOGo4R21fVnUxVHhtYkd5djVpYUxkS2Z1NmV5ZTRubGZDOEdMRHJiNG9NYWUyZXg4cWtkSXdfaW90eWExbHdUeElDeHB5YTZlUklYUkEzWHQ1RGtfbHc2QVg2VS1EVEJtUmR0WmRoYzRWaEt3Szc?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "Tue, 29 Dec 2026 20:46:00 GMT",
+    "query": "Urban Outfitters"
    },
    {
     "title": "28 businesses Huntsville wants to see in 2027\u2014480+ locals respond",
@@ -168,21 +161,70 @@
     "query": "Urban Outfitters"
    },
    {
-    "title": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmRqOGFVdXZlQUdmMUwyMFdTaXVnN1NVaFR2ejdxeWJ1SDJEdXhHa0l5SUhxSEN1N1pzRVdSTDBYemUwYnZRT0dwNkJxS2x0N3AxdC01MXlKYnZ4QkNmQlhicGl2Z0tYUGxMb2Q3NVB6U3ZFa21HcG9tcnhqbFZTdVpZQnk2ek1Xb0pxTVlIWmo0aHl6eGs0RW1RQjctR2N6TnJhY1VHSkhpOG16eGc?oc=5",
-    "source": "The Business Journals",
-    "published": "Tue, 29 Dec 2026 17:54:00 GMT",
-    "query": "Urban Outfitters"
+    "title": "Abercrombie & Fitch Company (ANF) Hit a 52 Week High, Can the Run Continue?",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVZaUXpFbk53TWVVbWFvSm4xRVVwei1PZHBqUEZfdktkT0lrWG40YmJZaUx5VXl2aGFoOHdoNmdrWEhtY1VKUDltX0hoYkw1RzRIME5kZG5ZS2t2YS1qYTVDMlJyYy1Ka3d0OEVQbWZsZGp2YXE3SEpRY0lIRmVCRkFIak9mWDF2YU1jRDJfT2lZYUlCMGppeGpWLTNDUQ?oc=5",
+    "source": "Nasdaq",
+    "published": "Tue, 29 Dec 2026 19:35:00 GMT",
+    "query": "Abercrombie Fitch"
    },
    {
-    "title": "The Story Behind Urban Outfitters\u2019 Controversial Kent State Sweatshirt",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3VZZ3RQaDBMLVk5ajBCX0VVZEF3N0lMeGFxX2FJOTl6T1NGZmRYNjNmLW1LWU5hQndjNDJLbmpDeUthOXlpbEJSanlIZVNpMzZXMURVdjZldzk4Y2lsLTdyTnVUbVowVlM5bHZtYkx5OWZuQ0plRkdZZVFTa1puNVZjNzZBbDYxUWFwYklpcnMxZG1PcXZBempYTU9XOV9ndkFjcg?oc=5",
-    "source": "VICE",
-    "published": "Mon, 28 Dec 2026 15:05:25 GMT",
-    "query": "Urban Outfitters"
+    "title": "Offensive Abercrombie and Fitch racist t-shirts removed by eBay",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjVWRnN2V3JvNmRZREcxYXptcDFSaWhXMlVtU2dsd3d5RDVveXhmQ0xWR3VVbFQ2VVoxOGxNNzBlNVBNaHgyRXctSHdoZXliNVBocGpNMnJsenNXdGVQVlBCRF93Q05jZ3pMZE1pMFFDdFdfLWNkTGtUaElJNWtrbGV6TE8?oc=5",
+    "source": "AsAmNews",
+    "published": "Tue, 29 Dec 2026 20:57:25 GMT",
+    "query": "Abercrombie Fitch"
+   },
+   {
+    "title": "Abercrombie End-of-Year Coupon Codes & Discounts for December 2026",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnJJam5taDNuRmNCZlBBTExrYVhFSk9LOUMxYTVUZXBEdlpOZG5xcUdUZkctRUZMaWptT0U2MHA1YjFTRERJZHpXU0dqeEk0TXl1Vk5tY2VVUERpM0ZvNkZ0Vm9LZjJpNFRKU1NlemdfWmkyWVd3eVdrdllfQlRUd3hPamJBWlhLM29pNW9DaVVZc1pPMm5iUmQxUG4xMkVEUDdzSEE2bkpReG5x?oc=5",
+    "source": "StyleCaster",
+    "published": "Tue, 29 Dec 2026 17:15:00 GMT",
+    "query": "Abercrombie Fitch"
    }
   ],
   "markets": [
+   {
+    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+    "source": "Bloomberg.com",
+    "published": "Wed, 30 Dec 2026 10:33:32 GMT",
+    "query": "stock market today"
+   },
+   {
+    "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5",
+    "source": "Kiplinger",
+    "published": "Tue, 29 Dec 2026 21:10:26 GMT",
+    "query": "stock market today"
+   },
+   {
+    "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+    "source": "The Motley Fool",
+    "published": "Tue, 29 Dec 2026 23:20:08 GMT",
+    "query": "stock market today"
+   },
+   {
+    "title": "Dow Jones Futures Rise After S&P 500 Tests Support; SpaceX, Amazon, Meta Near Buy Points",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+    "source": "Investor's Business Daily",
+    "published": "Wed, 30 Dec 2026 06:17:00 GMT",
+    "query": "stock market today"
+   },
+   {
+    "title": "Stock Market News for Dec 30, 2026",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0VhYlVabWs2MlMtZXhnZUpkMlB4WjExNVlaSi1vN3AydDB0ZWNEWW53VjlOUW12eUdKTjFESTlHTThwQkJReWt3NUNUV21USko0MW1iWTFnZS1HUUJmN3M0OXZDVDRtS3BubjFWbU9VejJ2ZEcza0s4MUxjYnhQMVFEQ252MWRqRTJoZ3pOT3lEeVE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 08:22:00 GMT",
+    "query": "stock market today"
+   },
+   {
+    "title": "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjh2ekZVZG1VZmF0LVhxRG4xZmtCeEpHVTV6Ullic04zTFloTWt1a25jSVVIdXk0M1RteHcxeHNib3Vrb1ZhZGFja1BIckNvY2h1SnV0U1BHU01ZX093STRPdVIxNVFVcUZ6Wk5YdnRUX3RKRkVfMVFEUXM0NDBlUFluWTktMEdFcTlxNXk5UHBCQmUzaVE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 07:08:00 GMT",
+    "query": "stock market today"
+   },
    {
     "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
@@ -191,106 +233,64 @@
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "published": "Mon, 28 Dec 2026 23:40:29 GMT",
+    "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+    "source": "Reuters",
+    "published": "Wed, 30 Dec 2026 11:03:44 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
+    "title": "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
     "source": "Barron's",
-    "published": "Tue, 29 Dec 2026 19:34:00 GMT",
+    "published": "Wed, 30 Dec 2026 04:38:54 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-    "source": "Nasdaq",
-    "published": "Tue, 29 Dec 2026 14:05:00 GMT",
+    "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWFtb0w2LVVDRkVXQ01FdTUzOVNZQXNIZzAtcFVndElFM1lneE5GZWtiQ0h2bVhzeWlQdVNPVFpmS2xIeWY5UGU5UWtsZ2x1OFUwTUNCZXdLN0dKd3RqdmVmaXd4UHpvZmw5bE40RHJlMEttOVA5bGpQVVBYSmJMbVNTVmNvR2lOQnhhcVJULTNyNVhNQnc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 09:26:01 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
     "source": "CNBC",
-    "published": "Mon, 28 Dec 2026 02:28:00 GMT",
+    "published": "Wed, 30 Dec 2026 07:49:43 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Federal Reserve raises interest rates, citing persistent inflation",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-    "source": "Mahomet Daily",
-    "published": "Tue, 29 Dec 2026 17:46:39 GMT",
-    "query": "Federal Reserve rates"
-   },
-   {
-    "title": "The rising cost of being poor in Iran: What the latest inflation figures reveal",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91WWF4SmlPcUNGYWF5NVl0RkpFaFpERUJrVjZJbkxqV3JYRDRlWTlEWnBIdk9XMmtqbjNDaHo4N1ZTZzhwYmFWbk5XUXdvbTBISkE?oc=5",
-    "source": "Iran International",
-    "published": "Tue, 29 Dec 2026 18:21:38 GMT",
-    "query": "inflation report"
-   },
-   {
-    "title": "Trump Blames Democrats for Iran Deal Delay, Cites 301% Inflation",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVFpQ21fcnNHZmFRZVVDTENKSGI5QnhsUjg2Nko5cUQ1WU1oNDlXRm9zX0k1aE5hSmtYc0pSalFDZm9ES1NLT2E0VG1yRDV3bFd2RUN2NWxETDhPTGduOHZ5Z0J5T2FrbUNVdjdjUzAxa0NYWkljZFVRYjg0SDJmc25DREl6bmJib1ZqN3FnYURGaG96clFtSDZZdlBJd05sT2RlcElBTFRRWmFBYzNpbnpEbHRpOEk?oc=5",
-    "source": "ClashReport",
-    "published": "Tue, 29 Dec 2026 16:40:00 GMT",
-    "query": "inflation report"
-   },
-   {
-    "title": "Seven Basic Money Questions, and Just 4% of Americans Got Every One Right. Adults 55 and Older Led on Inflation",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQmZKdkd6aGtFVzBiQ1FTMGo5dDdwbHNvZVA2eGgxcU5EZVhCQVUwYlhfY0xrS0s5a2ZobldYNWt1T3dHbDBueEVWM2piV3pmcTZEZV96SEc2MnlMdzdnaGxabmdjUUxodndaeTQ5SlZjMnYycGRNT0NTVTRDMmVXSW1MRDlvX09nVkhBZGtBcVRVSDg5NU1KVEZBcXVoY3RsYXJuQzR0UFBNM05yX2doZHp2WVJabzRZb2Z3LVZyN2RibHJJSUFZSWZzbmI1QTdDOUFlZnQzcmE3ZV9qVFRYUlZ0RVZ2alVqRDQ0YkFiNWk?oc=5",
-    "source": "24/7 Wall St.",
-    "published": "Tue, 29 Dec 2026 16:47:00 GMT",
-    "query": "inflation report"
-   },
-   {
-    "title": "Sunday fire at Maple Glen | Special report: Inflation is outpacing wages in Marysville | Two major criminal cases make the top 10 stories of 2026",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBud2xGSHJRVnpQSDZlLTZyckZXTkVmR1Etd0ZEeFI0dkhPRzVrYi1YNmt2Q3RfbWVuWDNJQVppcXBpX2hyMW5lZUxpYjhGU19wQXJ1eDRkZi1MNk5xMFhTb25fZkVBQ3lTNVVYeXUzZzQ0ZlRxR01yR0VIMmVDMlE?oc=5",
-    "source": "Marysville Matters",
-    "published": "Tue, 29 Dec 2026 11:02:13 GMT",
-    "query": "inflation report"
-   },
-   {
-    "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-    "source": "Forex.com",
-    "published": "Tue, 29 Dec 2026 04:40:33 GMT",
+    "title": "Despite inflation, Lexington nonprofits report year-end donations",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHVDb181dGlvVHpTV2FjelJ3Umh0QV9WZUV6RUdYS2wtTHlLbFBDYTJkOEdHUnlvZWZIZk9MZjl0YXhzZ2RPQ1ZHYVZTSFhpWE1kamNqekdsS1VKTjdkQVNsbGg1ZVpvMjdmUzZJOGZJTXBWTFVEdFFlZG1neksySFFDcHFpU1dURGY3T1VHQTdFWFo5LThidHlQenpkUdIBsgFBVV95cUxPcVFXT2xqVkxzTDBma3BxUVllSWRWUFp4M1lYY1kwM0p3TGFDRjlqQnh4UDBIbEYwcEloUnpKREc4dnhXb2FRYlZCUkRyTHhmT2xKb3BrX09xUHNPWGs3RlpsemVVdVJKRVdSUERiWGhPOV9sNGFWajBFeFc3THB0V2JtMUcyOU1LR1RkWUREUm54MTdTNkV0VTZrRjAwWWFBUjlMZUJ2NVR3aElKbG0wb2pn?oc=5",
+    "source": "WKYT",
+    "published": "Tue, 29 Dec 2026 22:33:00 GMT",
     "query": "inflation report"
    },
    {
     "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
     "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+    "published": "Wed, 30 Dec 2026 02:07:00 GMT",
     "query": "inflation report"
    },
    {
-    "title": "Oracle (ORCL), Why Is The Stock Getting Attention Now?",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFRSc3hGWUZEb3BpNjYweHZSWG5EanRXLXVjOUp5Rlc4WGR0TllVUTJUVjhjUUdERlpjNmlxTzJTaDNjczlWQ0RfSjJQLVpsTXY1QXR1dWcta2xoSks2WGs5QXhtUVc4WGo5aEQ4QVA3NVg1U1NpZnp0Vml0T1QzWGg5YU1CWjFMMmhwcWZJeEVmb2NINF8tOElB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 12:07:35 GMT",
-    "query": "Oracle stock"
+    "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
+    "source": "Forex.com",
+    "published": "Wed, 30 Dec 2026 06:02:45 GMT",
+    "query": "inflation report"
    },
    {
-    "title": "Oracle Stock Is Falling Tuesday: What's Going On?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFcxRnM3WTlXSzM0a2NzLUNhLUNZYnplX3dyR2hKbU93NjZVUWhVOUJybWlzOU8wLXFfeWh0SVFMM2ttSEhDUUxINTAzS0hvUnJqQkV4Z0pzOXJ4Qm1vUDl1V2tUenl2bV95RnhtZmNIR1RJYTVZVzlmcURvckEteHJYdk44cEpNVnBwckpfcU8zZ3F6Tk5paWZBX3lHVTFKUFBHR2NxY1d1VWs?oc=5",
-    "source": "Benzinga",
-    "published": "Tue, 29 Dec 2026 18:29:15 GMT",
-    "query": "Oracle stock"
-   },
-   {
-    "title": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150?",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1M5Zk9pTmtlR0RTYUlQNFZidTVIZGwxREZqam5IUXpzRUwydDN4X1V2dWlVZjBFWUlqLUl3cmVuMmluQlFNc2VhZTJzcEN3SFpkOWlRRzNENGNKa2dQSjNfY2djM0J3R0R1eWFFanJlckRIZVIwcjBLNG94RDNjbU9teVVTNWlJZzhXYlEtWjdHRFRWQkU0blhZS0ZRck9ia3owVUZraWctYnZhRkRFTWk2Z0trN1pMNExGSTlvMEVBVlhIWExsaWFOVGlocmVha0F4LXhsLXBkbjEzUlVCWFhua0JjYlFBbnJMTUxLdzRrSXJRVTc0dmxNdmpGdmE1?oc=5",
-    "source": "24/7 Wall St.",
-    "published": "Tue, 29 Dec 2026 17:55:00 GMT",
-    "query": "Oracle stock"
+    "title": "Food and travel costs climb as inflation rate slips to 2.9%",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjVIaC1yRFd1Z1ZiV2dkOTNXRXg3bkFPN2ZvaTNiSEQ2dTY5SHoxV0t1SWF0aF9fVEEyZy1abzJzT0lPaEhYUkNibEJ4cjFRT1lQb01nTENYZnNmVGVCWG5SSHliSUZ0eXBJQnRQQThZRGZCemE4Y1RYSkd2U0ZIdkJfdE1BaDJ3bnJIU09vQ3NZd0VzVktDRzFQMTJXMzZKcGlOd0hpVUh6YW5iMjFtUEgtYm10aWZ2RjZ2eFVBZw?oc=5",
+    "source": "Royal Gazette | Bermuda",
+    "published": "Wed, 30 Dec 2026 04:59:05 GMT",
+    "query": "inflation report"
    }
   ]
  },
  "errors": [
-  "news 'stock market today': HTTP Error 429: Too Many Requests"
+  "news 'retail sales': HTTP Error 429: Too Many Requests"
  ]
 }
