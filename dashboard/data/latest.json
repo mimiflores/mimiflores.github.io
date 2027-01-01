@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T12:50:13+00:00",
+ "updated": "2027-01-01T19:56:59+00:00",
  "macro": [
   {
    "id": "fed_upper",
    "series": "DFEDTARU",
    "label": "Fed funds target (upper)",
    "value": 4.25,
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "source": "https://fred.stlouisfed.org/series/DFEDTARU"
   },
   {
@@ -14,7 +14,7 @@
    "series": "DFEDTARL",
    "label": "Fed funds target (lower)",
    "value": 4.0,
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "source": "https://fred.stlouisfed.org/series/DFEDTARL"
   },
   {
@@ -77,17 +77,31 @@
  "headlines": {
   "retail": [
    {
-    "title": "T\u00fcrkiye renews ban on retail sales by foreign exhibitors at international fairs",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc0JzV2JzTjdLckxPN0FHLWE5VTVrVTZxSEdBMExzdjNPUlU4VkhZdXZTOU5ITVUxM1BTMjM1RGkzTDV2OUFfbkFXWjZoeDV2R1p0ekx3Qkd1d0JSS0VEcFpJaTBXUzBNRlBPUXd0OEZWWl9DRjJqOXFtMGxDV2pzYmF1TnJsTGUtRTBaT0JQUFc1d2Y1VmJXWTV0MjhQM183bTFZeTlaU2tNMXlMTWRIc3FKMkdHODFWeGNDLUhSZ0lTQ28?oc=5",
-    "source": "T\u00fcrkiye Today",
-    "published": "Fri, 01 Jan 2027 04:17:14 GMT",
+    "title": "Inflation-Adjusted Retail Sales Expanded Modestly",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTU3RHc2Z0ZRaFNVSHZlcmtVOHNNb0RXZWVPaHNMN1lXal9nSkREMnljODQ0VGw2RG9ybDFVcE9oU2N1MWhUT2JKUXoxUlVKSzQwa3l6a3FzM2Nnc2d0S1ZWbEdSZXBCZ2xMMzV0R3UwUl9lX0pEcjhKT2tMRTNNWVU5MFFjTHJFbjJKejRWeG5zV1NJNjFxdVpR?oc=5",
+    "source": "The Conference Board",
+    "published": "Fri, 01 Jan 2027 11:37:01 GMT",
     "query": "retail sales"
    },
    {
-    "title": "Retail sales up across the region in September",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSThjMjMtRlRNdW5ZVl84NHZ2V1l1MlV1azhtNzFmTFpTUmJZVV9WREdQaWpBdmJvRzg3S0dCYzhTVnR5akZtd0RnRFdRdF8ySURROVQ5WXllUHpuZmxnNWJfZHFta1ZweDBIZXR3TlVTZVhwWEYxOEszTGJkX1piRzBJSQ?oc=5",
-    "source": "GilaValleyCentral",
-    "published": "Thu, 31 Dec 2026 19:59:55 GMT",
+    "title": "Retail Sales Analysis: Off-Premise Table Wine Slide Widens as SB, NZ Gain",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RWVKMmNja2czT2ZwX0pZSHJMdklyc0RSMjJaWWhMdkxPU2tqTnRubW04TUNuUzB4dDNaMld3Mnd0QTRHUEx4WVpFRkhNOENfTHg0cVVEeGZmaVU?oc=5",
+    "source": "Wine Business",
+    "published": "Fri, 01 Jan 2027 11:11:44 GMT",
+    "query": "retail sales"
+   },
+   {
+    "title": "The Moscoe Group - Retail Sales and Strategy",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54VDhEc0tnM3hVb2gyRDNyZEJualBRbWtNWTlQR1dVSGFrLUpYU0tMaXJNbWFaNjUzRENoX2JpbTBJZzhYMzJBY3hxS0M?oc=5",
+    "source": "yespress.io",
+    "published": "Fri, 01 Jan 2027 14:44:13 GMT",
+    "query": "retail sales"
+   },
+   {
+    "title": "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNktDdXJBckZYSElZVEpJMk5senVjVjBaOVhQN1RlWDFNbGRISTRJYjlpdXYyTzl4MjRwM1ZSdVRpWU5NalVOWnRqUzlObVFVVzdZdkRYdm9wbHNHZkE2Q0NpMWJrUzVlRjBSZzIwcGF2RjM4eEZ3Y0w5YXdISklZWXRFVUVwdjlwakZqQkR3?oc=5",
+    "source": "Nasdaq",
+    "published": "Fri, 01 Jan 2027 15:30:00 GMT",
     "query": "retail sales"
    },
    {
@@ -98,24 +112,10 @@
     "query": "retail sales"
    },
    {
-    "title": "Fuel Price Surge Drives Up Retail Revenue in Greece Despite Falling Fuel Sales",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3Mybi1OVzF5VWNuajFuUjl2V0dNSDlRRmdlWWp6MGx5SEdZT3FjbkhtcVdsaVdUcEpySHYzN0lwdUZBdUd0ZWxfTTNRbnBDWnQtZF9vV2VNQWd5WXdUR2k3X3FGQl8tOXN3VVhuVnFUZDRKbEpsYzEzN0l4cFNLZUxsVQ?oc=5",
-    "source": "GreekReporter.com",
-    "published": "Fri, 01 Jan 2027 06:01:31 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXo4SDlWaUhXX1VkbWlZLTMzMGw0WmNzLVlLZE5PV284Wm50LWx0OF9HVlp4aWdiV1lTa003dGF1MkthOENiLVR1am1mUUFFdVNfemdpMC1rLXJlYl9NVzdMQnl5eFlOUVdZMzZBcjZ1TzQzdzlPRmlxV1Z6UXpWUTJzWGIybDFuRzBYUHB0bzNOSjhtV1I3ZFVkNER3Y2hWb052Mw?oc=5",
-    "source": "CleanTechnica",
-    "published": "Fri, 01 Jan 2027 12:38:12 GMT",
-    "query": "retail sales"
-   },
-   {
-    "title": "Texas bill could allow year-round fireworks sales",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMThiSENKWE5jMmdUR3dsMXhyNHhQUl9mT0xWR3RGeGlieTBVOThLby0tZFJOSTVJNy1tem5CRUdhNjFTb1RyZ0dUZ1gyY0Yta1pnaUZJOV9xc0puRWQyWjBrTkdVT1NwOTlEZ1lycWlnWVpRWEVWM1E0bVowOU81VWV0aEd0UDNTYTBaUzZpajVDZm1OdFHSAZsBQVVfeXFMTkx0NEVaREREaTMtLVdfWUt6TDZDOGYzMm82UGZXZ2tyWXJjS1ZZN1MybDNnZVhCQnp4THgxY3M5cUhEbjNIMXVucTAydkRSTG0zckh3ZHBOMGk2ZjZzQzRiaXlsR2JZOUY1Q1RmQUxVcW1mcXhKVUZQbGUwREd1eEtVTjg0dVM3TWdBcmlrNUJ5YnpTUFBsZGtkaWc?oc=5",
-    "source": "KXAN Austin",
-    "published": "Fri, 01 Jan 2027 12:03:53 GMT",
+    "title": "T\u00fcrkiye renews ban on retail sales by foreign exhibitors at international fairs",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc0JzV2JzTjdLckxPN0FHLWE5VTVrVTZxSEdBMExzdjNPUlU4VkhZdXZTOU5ITVUxM1BTMjM1RGkzTDV2OUFfbkFXWjZoeDV2R1p0ekx3Qkd1d0JSS0VEcFpJaTBXUzBNRlBPUXd0OEZWWl9DRjJqOXFtMGxDV2pzYmF1TnJsTGUtRTBaT0JQUFc1d2Y1VmJXWTV0MjhQM183bTFZeTlaU2tNMXlMTWRIc3FKMkdHODFWeGNDLUhSZ0lTQ28?oc=5",
+    "source": "T\u00fcrkiye Today",
+    "published": "Fri, 01 Jan 2027 04:17:14 GMT",
     "query": "retail sales"
    },
    {
@@ -126,10 +126,31 @@
     "query": "retail stocks"
    },
    {
+    "title": "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3cyb1ljVHFtQzZDOE14Yno1TGg1ellQU0dlZ1JNSGFTaVJfZGQ3YTVBRmtmaXZLcUlabkhKaUxNLURBNThMb2pBRnZzSDF3SzUxWXphRW5VZFhlcG04cDh5bXBIVE5MU1JqVmFEVDlsa2JGOEFjOGFycUF3dlBOOVNpOXZmakJJbTdXY2Vrcw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "Fri, 01 Jan 2027 16:06:41 GMT",
+    "query": "retail stocks"
+   },
+   {
     "title": "Torrid's Stock Price Ignores The Risks Ahead For A Leverage Retailer (NYSE:CURV)",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXpQN3JNTng2Qmh2Wkltd0liY3MzY0xJR190X2M2aklIc1NFdDE1Z1VpelItUVF4Yi1haHc4MkZRZVhzRE44NDlIYXZ2WXFDeFdvcnI0WTF4eU1nVEZKVzZjWnNuRk9oRS00RXRfTGk4TVhOWVo1N01XUzNmVVVBMkNXcHdSQjVzeTkxYzMxRGh5MmJDZVNfZG1BMUxNLUloLVhEVlZxQ3FzMEd6?oc=5",
     "source": "Seeking Alpha",
     "published": "Fri, 01 Jan 2027 11:55:33 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%\u2014Retail Bought the Wrong Side of the Data Center",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS0VDMWhZR2lwZjZ2ZU11czJjRlBXbTRSemczcUpCbHBsQ2JEREJINkdISGNtenNTZ3NfNFFTRGNsdFV2WjhqcXZzWUYxNXpmc3hoMUZ6RHRZcGxheVA2YUp5czdJU1dXYmJPNmJpdHJ1S25VeUFXY3ppYmV1SWswSUtvWjZPcFA5WXdEZS05YkZMQVJBc3NPM0JfaTRQNVhtTlJ3c0piS3JSbFV1OWpFTXQ5NlcwdlhwNU11Mk5oNGRNWFF0a18tcDFyMEExU0FYb1dmUWJOaFZXR2xWT0dBZFl2WQ?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "Fri, 01 Jan 2027 13:59:00 GMT",
+    "query": "retail stocks"
+   },
+   {
+    "title": "NCLH, RCL, CCL Stocks Dip Overnight \u2014 Are Retail Investors Looking Beyond The Geopolitical Shock?",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0dtNTRMY2xUU05hNTR5SDljTEQ3dlFjZFM5SzczTDdjZDVTVHdFQ0VDSVRHNkpvT2Zqelh1MXFYVVN2VzBPRTBEbnRJTmRUV0c1ODh0OS1tcEFTRDJ1cUJMbGRuQlNDYWFyTnVWUTFUMzdqaTNPMll0emJZem9UbW95N2JncG1JQTZscVJzaHJmSXFpZk5IcDJpTkg5NnZrVEVuQWNZY0FsSlNhRVI5ZzU5S3dVbkxHbExIY2lYYTN4MmhQN1pYcE1tMmFUYXJkS0VVZWNLc1VOS1NpM2dfY2s0WGZFWW1SaDdvdg?oc=5",
+    "source": "Stocktwits",
+    "published": "Fri, 01 Jan 2027 11:52:20 GMT",
     "query": "retail stocks"
    },
    {
@@ -140,27 +161,6 @@
     "query": "retail stocks"
    },
    {
-    "title": "Tesco Stock And UK Retailers Facing The Real Price War",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEM3M2NrMDFTNDVzcVN2by01VzUxUXljZVVPZVltTDdLUG1XMmdubTdpeGJkc25ScF9uY1FnaElucmI2SGJMLU5VdERzTFNoaEJLOWdEN3hFZ0c0RXVQUWMyWGpVUTFLT09Dd2FQYVdKcVZoakhjcDFlVzE1SC1kMmpuNjRFRG5sYW1iVS11WFo4SWNaREoybEE4NVU?oc=5",
-    "source": "Yahoo Finance",
-    "published": "Thu, 31 Dec 2026 18:08:12 GMT",
-    "query": "retail stocks"
-   },
-   {
-    "title": "NCLH, RCL, CCL Stocks Dip Overnight \u2014 Are Retail Investors Looking Beyond The Geopolitical Shock?",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0dtNTRMY2xUU05hNTR5SDljTEQ3dlFjZFM5SzczTDdjZDVTVHdFQ0VDSVRHNkpvT2Zqelh1MXFYVVN2VzBPRTBEbnRJTmRUV0c1ODh0OS1tcEFTRDJ1cUJMbGRuQlNDYWFyTnVWUTFUMzdqaTNPMll0emJZem9UbW95N2JncG1JQTZscVJzaHJmSXFpZk5IcDJpTkg5NnZrVEVuQWNZY0FsSlNhRVI5ZzU5S3dVbkxHbExIY2lYYTN4MmhQN1pYcE1tMmFUYXJkS0VVZWNLc1VOS1NpM2dfY2s0WGZFWW1SaDdvdg?oc=5",
-    "source": "Stocktwits",
-    "published": "Fri, 01 Jan 2027 02:27:45 GMT",
-    "query": "retail stocks"
-   },
-   {
-    "title": "Chewy vs. Five Below: Which Retail Stock Is a Better Buy for 2027?",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWmxPdm56NnZocVFScW1MNnN4YjBteElxanBoQlYzQUxGTk1iX1V0eTVOcm43Y0gwSFVqTzJ6Q3JBcjl2RG5zUWlOR0hZOFBGcl9CQWhCZ2xUcUJJTVhpcUllYU1zZ3MwaVZINzVoSnhOWDZfbEk0NEhnRnlOVU5FSkp2RnM1aDRYc25xV25MUXF1YlhTSFBlU2FUdjFfQ0VtMmlKUGVkOW1CNkNVMWItRzVIVVVpcU0?oc=5",
-    "source": "The Motley Fool",
-    "published": "Wed, 30 Dec 2026 21:30:01 GMT",
-    "query": "retail stocks"
-   },
-   {
     "title": "Urban Outfitters, Inc. (URBN) Stock Forecasts",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcThGaWlvczY2Nk9SdUlXR1Nndmx0cTRzMldKemhoTHU4Z0VjcUJycVBjWVI2dFl5eWlHM2RPVGdOR0dKVk9aTm5qdW9hZ09kcjB4eUNxT09fQ2RSUTMzVlIwMHE0cVRRbVdVMGxleWZfLVJ3NEdmcVY3Y0dvX3ZJWkR3SEpDc01Ec3pYeGNURjQ?oc=5",
     "source": "Yahoo! Finance Canada",
@@ -168,33 +168,33 @@
     "query": "Urban Outfitters"
    },
    {
-    "title": "How Urban Outfitters is transforming its beauty floor",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUJrUUVWcE44UFdVd0VWUlJUbnFJYmlHdGsyN003RFZaTGdUaG5RblZkVGtPenptWndUZTFkaXk3eEtMVThUQThIM1ZqS2I5bWtCVm83LVFzTC1heW9RSk12ZHRYWWhiVkt5NVQyeWdYRTVyckJiZHYxNmozN3JGcnNjM2FaUjJuTFdF?oc=5",
+    "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUlpSG1laFhVZzk1T3A2U0ozYjNiSzdRZGtlRzRmWGp5bGtmTUl2cEpaY294dWJNUmNLUUVHQVE4Z1lYUTQ0cVkzZFVaZDNyNHhIdlRqNXM3eGdFbVFmZWhiWkxkY2hJYVZubVVtcU1NcS1HMVZocWx0VVlvcVV3REZxSEgzOUhmUzJ4d19XUzlzdnN6NEYxZGo4R285ODZjRHk3bzdXc1pSLXNNZkFLTGszNA?oc=5",
     "source": "Glossy",
-    "published": "Wed, 30 Dec 2026 16:41:29 GMT",
+    "published": "Fri, 01 Jan 2027 13:12:24 GMT",
     "query": "Urban Outfitters"
    },
    {
-    "title": "Anthropologie parent company Urbn to bring thrift-discount store to Georgia - Atlanta Business Chronicle",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGVrT3JxcEFJNTNnMnpIUGFELS1KRlNVdW9ScmkwRl9FVFNJbFd6bkF4RUkzNjg0ZVhBbzY4RHZpcVZRZFZlSFlNT2N4NmJKRmxpMXNHVTRwTVA5c3FSYk5PcUt3MS1sYXE3MEwwdUNTbUVWOEh5NGl5RjVlbVRZZldNaW10M2dfSDlxRnhVRQ?oc=5",
-    "source": "The Business Journals",
-    "published": "Wed, 30 Dec 2026 14:46:00 GMT",
+    "title": "Rent the Runway\u2019s Apparel Rental and Subscription Model",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmhVaDZYaE5hMmhuYm1QaGdRODI5cGFCQ0VjekVoT2xzUm1UbFhXR2hZeHVwb040eWZVUDZsc19ZSGxkcTlkaDVQandjeF9hNnlLdTYwdlJQU1VVVWo2amh1VFV5UENwbzhMdUNnWm4tUkVEVmNQM3NkSHhwemJnd1RWOW1VWDJHUW5WVXlvdw?oc=5",
+    "source": "MarkHub24",
+    "published": "Thu, 31 Dec 2026 16:26:22 GMT",
     "query": "Urban Outfitters"
    }
   ],
   "markets": [
    {
+    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
+    "source": "AgroLatam",
+    "published": "Fri, 01 Jan 2027 16:45:38 GMT",
+    "query": "stock market today"
+   },
+   {
     "title": "U.S. markets are closed Jan. 1, but these exchanges are open",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGFKZzNsMjNWQVhSWTVPU3dwVmcza1JaU2l4dUZxdVhCaWFTWW40TFh3VE95RGZoYzMybThReXBjX29hX1daU3dFNFg2YlVIWVZheFg3ZWhvWDlxV2pNLXF5cE84S2l5em83VjF2dXJQd2J2d0VRMFdXcUZ0RjNIem1RQUQtbnV2aVF5R3hncU4wUDJBRXJLbFpicGlVcDItQnc?oc=5",
     "source": "Naples Daily News",
     "published": "Fri, 01 Jan 2027 11:04:00 GMT",
-    "query": "stock market today"
-   },
-   {
-    "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFZPT2hVcHFkNi1RU0xfUU5EM0Y2aV9XeWV3ZlNSWlVTWFVyNHJlcUNFM2ZBQXRtU0UxdjdNTUpHdmp2XzlFcmdvZ0hCZXlnNWxXM0NtTlF3clBUTFBrQ0hHUF9qZzZ6Q2d3eHVoQmYwQlhROS1XYXM4MUJBV04zUkxsQkZ0bk1zemtiVTFSekZRc3BvTVhSNHllYUl0TU5XemN6bFhOZG14bC1y?oc=5",
-    "source": "Kiplinger",
-    "published": "Thu, 31 Dec 2026 21:09:15 GMT",
     "query": "stock market today"
    },
    {
@@ -205,24 +205,24 @@
     "query": "stock market today"
    },
    {
-    "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
-    "source": "The Motley Fool",
-    "published": "Thu, 31 Dec 2026 22:19:21 GMT",
+    "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNMMi1hc3llWW82eHU0YjQ3cThvZGg1U1JRMW9PbVFQNzVXUU5yQk9KNXpIN3BVbFpPUXRQeWdIcnV2MG5pdzhGRkpHbnJSYTJob3B1RXFRQzV1a05KcEdvQ2JUdTEwQlpWelM1X1VFcHROa3JPbXdNd3pIU3NicFRFdmd0dTV0Q2tZa1IwLXAtWDlza2QwNDl6R2tFdS1fdnd6b0JEQjZja0QzSUhYN05ITm5yS09LUFItVzNn?oc=5",
+    "source": "Nasdaq",
+    "published": "Fri, 01 Jan 2027 13:40:00 GMT",
     "query": "stock market today"
    },
    {
-    "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5",
-    "source": "The Motley Fool",
-    "published": "Thu, 31 Dec 2026 21:29:41 GMT",
+    "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFZPT2hVcHFkNi1RU0xfUU5EM0Y2aV9XeWV3ZlNSWlVTWFVyNHJlcUNFM2ZBQXRtU0UxdjdNTUpHdmp2XzlFcmdvZ0hCZXlnNWxXM0NtTlF3clBUTFBrQ0hHUF9qZzZ6Q2d3eHVoQmYwQlhROS1XYXM4MUJBV04zUkxsQkZ0bk1zemtiVTFSekZRc3BvTVhSNHllYUl0TU5XemN6bFhOZG14bC1y?oc=5",
+    "source": "Kiplinger",
+    "published": "Thu, 31 Dec 2026 21:09:15 GMT",
     "query": "stock market today"
    },
    {
-    "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation \u2014 And Of Course, The Fed",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
-    "source": "Investor's Business Daily",
-    "published": "Thu, 31 Dec 2026 21:22:00 GMT",
+    "title": "Breakfast News: The 2026 Stock Market in 9 Charts",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4NWhqdHZJM1NWcjZNVmYyYkNzSWZ3N2gxMS1PYmJ2WV8xU2JIYkg3UnRhMS1zaGlvaWRsMnc2T2NkVlNPMzVKN05WekdDSlh3blFCTDRuNGxOTjdKdHY4V1NaYTJOZHl3YjlPbXlMVGNqSVljZ3VLNTEtczFhQQ?oc=5",
+    "source": "Nasdaq",
+    "published": "Fri, 01 Jan 2027 12:50:00 GMT",
     "query": "stock market today"
    },
    {
@@ -247,17 +247,17 @@
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Fed could hike rates again in January before giving the stock market a break",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
+    "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXROeXJBb0RrWEFueHVuUE1rT0dZQ2w0Y3ZGRXJBdHpPbUVBNUhDMURuODljZmJXcEx3N0Qydy14c2o1WEhmMENCNUlLcXJlcmo4MDB2OTh3bXRYNGlmRUJxcXpsd1RuX2JiWEp5MHRXcUEtQWREZWl2cG5DNWpOdEpCQW9GVzNwVk52YmdEUkN4MXJoOXJaMWxB?oc=5",
     "source": "Yahoo Finance",
-    "published": "Thu, 31 Dec 2026 15:38:12 GMT",
+    "published": "Fri, 01 Jan 2027 15:35:02 GMT",
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-    "source": "CNBC",
-    "published": "Wed, 30 Dec 2026 19:12:29 GMT",
+    "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+    "source": "Baltimore Sun",
+    "published": "Fri, 01 Jan 2027 13:36:38 GMT",
     "query": "Federal Reserve rates"
    },
    {
@@ -268,10 +268,10 @@
     "query": "Federal Reserve rates"
    },
    {
-    "title": "Fed minutes expected to show debate on inflation, rate path for 2027",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlJqQnhGNkpCcHFMb1VmNFkxdHo2bXRGZi1nN1lqdjlKbGdjUUcwWVhYblZXUkFLanFlOEYxVVhGYkFvWkthaUdIeUlpVThXS1ZzWnZhZW1PNi1YdmxOX1FleWJUeUhyWndmWENZTG5yQkxUZDNGSGxMWmtXaWVVZDRTYmJKZXhSNjNuQ0lhdTU3MW5fRzBKeXBWRmg5TFk?oc=5",
-    "source": "China Labour Bulletin",
-    "published": "Fri, 01 Jan 2027 09:44:00 GMT",
+    "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDNpUEktdU83MnZUNmdrNFBIMmhWVmxjRWFqZkNOWjNLTHdHazY5cngwQjBnUW9vMkhRd083OWZJVkc5VHJmbHlSNDVQTnYxc0pNVXU1NjVpb0JGNkhEOE1Xc01STG1DdXh5NkQ4YWJhQ1FKaDVER3BJWEN6RjNXTDVOaUV3TGVaemIzYlVNZWszdUIyVXdZMmJ0LVpCcHRvUjgwSzFJSFBObWM5YUtPeWtn?oc=5",
+    "source": "Bloomberg",
+    "published": "Fri, 01 Jan 2027 14:10:18 GMT",
     "query": "inflation report"
    },
    {
@@ -282,10 +282,10 @@
     "query": "inflation report"
    },
    {
-    "title": "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-    "source": "Bloomberg.com",
-    "published": "Fri, 01 Jan 2027 06:00:00 GMT",
+    "title": "Fed minutes expected to show debate on inflation, rate path for 2027",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlJqQnhGNkpCcHFMb1VmNFkxdHo2bXRGZi1nN1lqdjlKbGdjUUcwWVhYblZXUkFLanFlOEYxVVhGYkFvWkthaUdIeUlpVThXS1ZzWnZhZW1PNi1YdmxOX1FleWJUeUhyWndmWENZTG5yQkxUZDNGSGxMWmtXaWVVZDRTYmJKZXhSNjNuQ0lhdTU3MW5fRzBKeXBWRmg5TFk?oc=5",
+    "source": "China Labour Bulletin",
+    "published": "Fri, 01 Jan 2027 09:44:00 GMT",
     "query": "inflation report"
    }
   ]
